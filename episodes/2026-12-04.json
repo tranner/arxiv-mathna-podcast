@@ -1,0 +1,161 @@
+{
+  "date": "2026-12-04",
+  "title": "arXiv Numerical Analysis Daily (Beta) \u2014 2026-12-04",
+  "duration_seconds": 759.963,
+  "deep_dive": [
+    {
+      "arxiv_id": "2612.05316v1",
+      "title": "Amortized Mesh Adaptation on Surfaces using Graph Neural Diffusion",
+      "authors": [
+        "Erik Jansson",
+        "James Rowbottom",
+        "Chris Budd",
+        "Carola-Bibiane Sch\\\"onlieb",
+        "Georg Maierhofer"
+      ],
+      "link": "https://arxiv.org/abs/2612.05316"
+    },
+    {
+      "arxiv_id": "2612.04800v1",
+      "title": "A node-based uniform strain virtual element method for non-Newtonian Stokes flow simulations",
+      "authors": [
+        "Edgardo Olate-Sanzana",
+        "Alejandro Ortiz-Bernardin",
+        "Edoardo Artioli"
+      ],
+      "link": "https://arxiv.org/abs/2612.04800"
+    },
+    {
+      "arxiv_id": "2612.05980v1",
+      "title": "Simulation and Inference of Gaussian Whittle--Mat\\'ern Fields with Spatially Varying Smoothness",
+      "authors": [
+        "Hamza Ruzayqat",
+        "Wenyu Lei",
+        "David Bolin",
+        "George Turkiyyah",
+        "Omar Knio"
+      ],
+      "link": "https://arxiv.org/abs/2612.05980"
+    }
+  ],
+  "roundup": [
+    {
+      "arxiv_id": "2612.05404v1",
+      "title": "Resolving logarithmic singularities in structurally symmetric multi-component Cahn-Hilliard equations: An alternating direction method of multipliers approach",
+      "authors": [
+        "Ruo Li",
+        "Shengtong Liang",
+        "Xin Liu",
+        "Zhonghua Qiao"
+      ],
+      "link": "https://arxiv.org/abs/2612.05404"
+    },
+    {
+      "arxiv_id": "2612.05605v1",
+      "title": "High-Order and WENO Discretizations for Elliptic Obstacle and Free-Boundary Problems: Monotonicity Barriers, Filtered Schemes, and IMEX Acceleration",
+      "authors": [
+        "Peeyush Singh"
+      ],
+      "link": "https://arxiv.org/abs/2612.05605"
+    },
+    {
+      "arxiv_id": "2612.04622v1",
+      "title": "Lego-Diffusion: Compositional Structure-Preserving Generative Operators for Multiphysics PDEs from Sparse Observations",
+      "authors": [
+        "Bongseok Kim",
+        "Jiahao Zhang",
+        "Yueqi Wang",
+        "Guang Lin"
+      ],
+      "link": "https://arxiv.org/abs/2612.04622"
+    },
+    {
+      "arxiv_id": "2612.05024v1",
+      "title": "Geometric Fourier-Galerkin methods for the derivative nonlinear Schr\\\"odinger equation and convergence analysis under low-regularity assumptions",
+      "authors": [
+        "Zhao Wang",
+        "Junjie Li",
+        "Chun Li"
+      ],
+      "link": "https://arxiv.org/abs/2612.05024"
+    },
+    {
+      "arxiv_id": "2612.05951v1",
+      "title": "A comparison of high order entropy stable discontinuous Galerkin methods for compressible flows",
+      "authors": [
+        "Raymond Park",
+        "Jesse Chan"
+      ],
+      "link": "https://arxiv.org/abs/2612.05951"
+    },
+    {
+      "arxiv_id": "2612.06263v1",
+      "title": "Entropy-conservative DGSEM for the multi-fluid 5-moment Vlasov-Maxwell-GLM equations",
+      "authors": [
+        "Daniel Bach",
+        "Gregor Gassner"
+      ],
+      "link": "https://arxiv.org/abs/2612.06263"
+    },
+    {
+      "arxiv_id": "2612.04821v1",
+      "title": "Artificial compressibility for the Navier--Stokes equations: parameter-robust estimates and divergence compatible POD pressure evolution",
+      "authors": [
+        "Rihui Lan",
+        "Junyue Wang",
+        "Jorge Reyes"
+      ],
+      "link": "https://arxiv.org/abs/2612.04821"
+    },
+    {
+      "arxiv_id": "2612.05969v1",
+      "title": "Rare Chance-Constrained Freeway Traffic Control via Large Deviation Approximations",
+      "authors": [
+        "Rui Xu",
+        "Shanyin Tong",
+        "Xuan Di"
+      ],
+      "link": "https://arxiv.org/abs/2612.05969"
+    },
+    {
+      "arxiv_id": "2612.06186v1",
+      "title": "Differentiable 3D Quantum Transport Beyond Potentials",
+      "authors": [
+        "Eshwar R A",
+        "Shreyus Goutham Kumar"
+      ],
+      "link": "https://arxiv.org/abs/2612.06186"
+    },
+    {
+      "arxiv_id": "2612.04720v1",
+      "title": "Formalizing Leray-Hopf Nonuniqueness for the Unforced Navier-Stokes Equations",
+      "authors": [
+        "Robert Joseph George",
+        "Changhe Yang",
+        "Peicong Song",
+        "Thomas Y. Hou",
+        "Anima Anandkumar"
+      ],
+      "link": "https://arxiv.org/abs/2612.04720"
+    },
+    {
+      "arxiv_id": "2612.06045v1",
+      "title": "An Elman-type bound for flexible GMRES",
+      "authors": [
+        "Stefan G\\\"uttel",
+        "Lauri Nyman"
+      ],
+      "link": "https://arxiv.org/abs/2612.06045"
+    },
+    {
+      "arxiv_id": "2612.06030v1",
+      "title": "Flow-based Slice Sampling",
+      "authors": [
+        "Anne Gierich",
+        "Paul Hagemann",
+        "Bj\\\"orn Sprungk"
+      ],
+      "link": "https://arxiv.org/abs/2612.06030"
+    }
+  ]
+}
