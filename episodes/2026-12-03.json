@@ -1,0 +1,162 @@
+{
+  "date": "2026-12-03",
+  "title": "arXiv Numerical Analysis Daily (Beta) \u2014 2026-12-03",
+  "duration_seconds": 705.123,
+  "deep_dive": [
+    {
+      "arxiv_id": "2612.03292v1",
+      "title": "A Structure-Preserving ALE Finite Element Method with Exact Volume, Mass, and Charge Conservation for Two-Phase Inductionless MHD Flows",
+      "authors": [
+        "Shitian Dong",
+        "Haiyan Su",
+        "Zongze Yang",
+        "Quan Zhao"
+      ],
+      "link": "https://arxiv.org/abs/2612.03292"
+    },
+    {
+      "arxiv_id": "2612.03093v1",
+      "title": "Mesh sensitivity and convergence of the finite element material derivative for the Stokes problem",
+      "authors": [
+        "Julius Fergy Tiongson Rabago",
+        "Hirofumi Notsu"
+      ],
+      "link": "https://arxiv.org/abs/2612.03093"
+    },
+    {
+      "arxiv_id": "2612.03840v1",
+      "title": "The inf-sup constant of the divergence on regular polygons",
+      "authors": [
+        "Xuefeng Liu"
+      ],
+      "link": "https://arxiv.org/abs/2612.03840"
+    }
+  ],
+  "roundup": [
+    {
+      "arxiv_id": "2612.03050v1",
+      "title": "Optimal rational approximation with anisotropic adaptive finite elements for the spectral fractional Helmholtz equation",
+      "authors": [
+        "Youngho Min",
+        "Young Ju Lee",
+        "Seungil Kim"
+      ],
+      "link": "https://arxiv.org/abs/2612.03050"
+    },
+    {
+      "arxiv_id": "2612.03905v1",
+      "title": "Numerical methods for the Gross-Pitaevskii equation with pump and decay",
+      "authors": [
+        "Yongyong Cai",
+        "Yingda Chen",
+        "Yingkai Li",
+        "Xinran Ruan"
+      ],
+      "link": "https://arxiv.org/abs/2612.03905"
+    },
+    {
+      "arxiv_id": "2612.03992v1",
+      "title": "Cell accuracy and penalty scaling for least-squares weak Galerkin methods on graded meshes",
+      "authors": [
+        "Chunmei Wang"
+      ],
+      "link": "https://arxiv.org/abs/2612.03992"
+    },
+    {
+      "arxiv_id": "2612.03622v1",
+      "title": "Geometry-independent closure estimates for Maubach--Traxler bisections",
+      "authors": [
+        "Lars Diening",
+        "Johannes Storn"
+      ],
+      "link": "https://arxiv.org/abs/2612.03622"
+    },
+    {
+      "arxiv_id": "2612.02913v1",
+      "title": "A structure-preserving diffuse-interface discontinuous Galerkin method for two-way coupled rigid bodies in compressible inviscid flow",
+      "authors": [
+        "Jielin Yang",
+        "Guosheng Fu"
+      ],
+      "link": "https://arxiv.org/abs/2612.02913"
+    },
+    {
+      "arxiv_id": "2612.03546v1",
+      "title": "Wavenumber-explicit Stability and High-order Finite Element Analysis of Helmholtz Scattering with Uniaxial PML Truncation",
+      "authors": [
+        "Yonglin Li",
+        "Yihan Wang",
+        "Juntao You"
+      ],
+      "link": "https://arxiv.org/abs/2612.03546"
+    },
+    {
+      "arxiv_id": "2612.03904v1",
+      "title": "An ELM-Based Wave-Family-Aware Neural Method with Topology Reconstruction for Hyperbolic Conservation Laws",
+      "authors": [
+        "Jie Qu",
+        "Jianguo Huang"
+      ],
+      "link": "https://arxiv.org/abs/2612.03904"
+    },
+    {
+      "arxiv_id": "2612.04331v1",
+      "title": "Adaptive Gaussian Approximation of Elliptic Problems",
+      "authors": [
+        "Daniel Fern\\'andez",
+        "Enrique Zuazua"
+      ],
+      "link": "https://arxiv.org/abs/2612.04331"
+    },
+    {
+      "arxiv_id": "2612.02462v1",
+      "title": "SympNO: Intrinsic structure-preserving symplectic neural operator for Hamiltonian PDEs",
+      "authors": [
+        "Weijun Zhang",
+        "Chenyu Zeng",
+        "Jitong Zhu",
+        "Daniel Zhengyu Huang",
+        "Pengzhan Jin"
+      ],
+      "link": "https://arxiv.org/abs/2612.02462"
+    },
+    {
+      "arxiv_id": "2612.02853v1",
+      "title": "Machine Learning Moment Closure for the Radiative Transfer Equation: Enforcing Hyperbolicity and Wave-Speed Bounds",
+      "authors": [
+        "Bongseok Kim",
+        "Guang Lin"
+      ],
+      "link": "https://arxiv.org/abs/2612.02853"
+    },
+    {
+      "arxiv_id": "2612.03480v1",
+      "title": "Cumulative Monte Carlo estimators for Robin boundary conditions",
+      "authors": [
+        "Louis d'Alen\\c{c}on",
+        "Daniel Yaacoub",
+        "M\\'egane Bati",
+        "St\\'ephane Blanco",
+        "Mathis Boiteau",
+        "J\\'er\\'emi Dauchet",
+        "S\\'ebastien Dutour",
+        "Richard Fournier",
+        "Fr\\'ed\\'eric Hourdin",
+        "Antoine Loehrmann",
+        "Najda Villefranque",
+        "Thomas Vourc'h"
+      ],
+      "link": "https://arxiv.org/abs/2612.03480"
+    },
+    {
+      "arxiv_id": "2612.04097v1",
+      "title": "Analysis of the Reduced Inverse Born Series",
+      "authors": [
+        "Manabu Machida",
+        "John C. Schotland",
+        "Jenn-Nan Wang"
+      ],
+      "link": "https://arxiv.org/abs/2612.04097"
+    }
+  ]
+}
