@@ -1,0 +1,161 @@
+{
+  "date": "2026-12-09",
+  "title": "arXiv Numerical Analysis Daily (Beta) \u2014 2026-12-09",
+  "duration_seconds": 1051.543,
+  "deep_dive": [
+    {
+      "arxiv_id": "2612.12545v1",
+      "title": "Arbitrarily high-order structure-preserving parametric finite element methods for solid-state dewetting in three dimensions",
+      "authors": [
+        "Dongmin Wang"
+      ],
+      "link": "https://arxiv.org/abs/2612.12545"
+    },
+    {
+      "arxiv_id": "2612.13600v1",
+      "title": "An Efficient FFT--Woodbury Shifted Interface Method for Robin Interfaces on Unfitted Cartesian Grids",
+      "authors": [
+        "Cheng-Hau Yang",
+        "Mark C. Messner",
+        "Tianchen Hu"
+      ],
+      "link": "https://arxiv.org/abs/2612.13600"
+    },
+    {
+      "arxiv_id": "2612.13407v1",
+      "title": "A Massively Parallel Three-Grid Multiscale Preconditioner on GPUs for High-Contrast Flow Problems",
+      "authors": [
+        "Wentian Zhong",
+        "Shubin Fu",
+        "Xiang Zhong"
+      ],
+      "link": "https://arxiv.org/abs/2612.13407"
+    }
+  ],
+  "roundup": [
+    {
+      "arxiv_id": "2612.13394v1",
+      "title": "Learning Spatial Priors on Unstructured Meshes for Electrocardiographic Imaging",
+      "authors": [
+        "Manuel Haas",
+        "Thomas Grandits",
+        "Arsenii Dokuchaev",
+        "Thomas Beiert",
+        "Simone Pezzuto",
+        "Alexander Effland"
+      ],
+      "link": "https://arxiv.org/abs/2612.13394"
+    },
+    {
+      "arxiv_id": "2612.12377v1",
+      "title": "An Energy Stable and Boundedness-Preserving Lumped Mass Finite Element Scheme with Exponential Integrator for the Diblock-Copolymer-Homopolymer Model under Soft Confinement",
+      "authors": [
+        "Xiao Li",
+        "Baoyan Sun",
+        "Zhen Xu"
+      ],
+      "link": "https://arxiv.org/abs/2612.12377"
+    },
+    {
+      "arxiv_id": "2612.13393v1",
+      "title": "A Learning-Automated finite element method for electrical interface problems with an unknown flux jump",
+      "authors": [
+        "Nan Zhou",
+        "Xu Zhang",
+        "Ruchi Guo"
+      ],
+      "link": "https://arxiv.org/abs/2612.13393"
+    },
+    {
+      "arxiv_id": "2612.11803v1",
+      "title": "A Numerical Comparison of MultiElectrode Array Model and Surrogate Approaches for Derived Cardiac Tissues",
+      "authors": [
+        "Sofia Botti",
+        "Marco Favino"
+      ],
+      "link": "https://arxiv.org/abs/2612.11803"
+    },
+    {
+      "arxiv_id": "2612.11752v1",
+      "title": "Conservative Piecewise Random-Feature Flux Reduction for Two-Phase Flow in Porous Media",
+      "authors": [
+        "Peiqi Li",
+        "Jie Chen",
+        "Hui Zhang"
+      ],
+      "link": "https://arxiv.org/abs/2612.11752"
+    },
+    {
+      "arxiv_id": "2612.11773v1",
+      "title": "Discretization of the Fluctuating Active Matter Equation and Weak Error Estimates",
+      "authors": [
+        "Federico Cornalba",
+        "Zhengyan Wu",
+        "Johannes Zimmer"
+      ],
+      "link": "https://arxiv.org/abs/2612.11773"
+    },
+    {
+      "arxiv_id": "2612.12876v1",
+      "title": "A domain decomposition scheme for couplings between local and nonlocal equations with Neumann boundary conditions",
+      "authors": [
+        "Gabriel Acosta",
+        "Francisco Bersetche",
+        "Ignacio Ceresa Dussel",
+        "Julio D. Rossi"
+      ],
+      "link": "https://arxiv.org/abs/2612.12876"
+    },
+    {
+      "arxiv_id": "2612.13466v1",
+      "title": "A Comparative Study of Lattice Boltzmann Methods for Elastodynamics",
+      "authors": [
+        "Florian Kaiser",
+        "Oliver Boolakee",
+        "Henning M\\\"uller",
+        "Ralf M\\\"uller",
+        "Mathias J. Krause",
+        "Fedor Bukreev"
+      ],
+      "link": "https://arxiv.org/abs/2612.13466"
+    },
+    {
+      "arxiv_id": "2612.12354v1",
+      "title": "An ADER active flux scheme on unstructured triangular meshes",
+      "authors": [
+        "Remi Abgrall",
+        "Michael Dumbser",
+        "Yongle Liu"
+      ],
+      "link": "https://arxiv.org/abs/2612.12354"
+    },
+    {
+      "arxiv_id": "2612.12191v1",
+      "title": "Affine Invariant Exponential Convergence for Covariance Preconditioned Mean-Field Langevin",
+      "authors": [
+        "Hong Ye Tan",
+        "Yifan Chen"
+      ],
+      "link": "https://arxiv.org/abs/2612.12191"
+    },
+    {
+      "arxiv_id": "2612.12032v1",
+      "title": "Variational crimes in the finite-element method for nonlocal problems: a piece-wise constant quadrature",
+      "authors": [
+        "F\\'elix del Teso",
+        "Stefano Fronzoni",
+        "David G\\'omez-Castro"
+      ],
+      "link": "https://arxiv.org/abs/2612.12032"
+    },
+    {
+      "arxiv_id": "2612.12484v1",
+      "title": "Weak convergence of constraint-preserving methods for stochastic differential algebraic equations with moving subspaces and non-globally Lipschitz coefficients",
+      "authors": [
+        "Caiyuan Zhu",
+        "Ziheng Chen"
+      ],
+      "link": "https://arxiv.org/abs/2612.12484"
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "date": "2026-12-17",
+  "title": "arXiv Numerical Analysis Daily (Beta) \u2014 2026-12-17",
+  "duration_seconds": 688.454,
+  "deep_dive": [
+    {
+      "arxiv_id": "2612.26714v1",
+      "title": "A boundary-based Green-Lagrange strain measure for geometrically nonlinear hybrid virtual elements on polygonal meshes",
+      "authors": [
+        "Francesco S. Liguori",
+        "Antonio Madeo"
+      ],
+      "link": "https://arxiv.org/abs/2612.26714"
+    },
+    {
+      "arxiv_id": "2612.27003v1",
+      "title": "Higher-order isogeometric phase-field modeling of brittle fatigue fracture: a spatial acceleration complementary to cycle jumping",
+      "authors": [
+        "Luigi Greco",
+        "Lars Radtke",
+        "Massimo Carraturo",
+        "Ernst Rank",
+        "Alessandro Reali",
+        "Simone Morganti"
+      ],
+      "link": "https://arxiv.org/abs/2612.27003"
+    },
+    {
+      "arxiv_id": "2612.25760v1",
+      "title": "Spurious Long-Time Statistics at Vanishing Courant Number Despite Finite-Time Convergence and Uniform-in-Time $L^2$ Bounds",
+      "authors": [
+        "Xiaoming Wang",
+        "Haoxuan Xu"
+      ],
+      "link": "https://arxiv.org/abs/2612.25760"
+    }
+  ],
+  "roundup": [
+    {
+      "arxiv_id": "2612.25172v1",
+      "title": "Extending geometric integrators to control systems -- an example study",
+      "authors": [
+        "Oscar Cosserat",
+        "Damiano Rigo",
+        "Vladimir Salnikov"
+      ],
+      "link": "https://arxiv.org/abs/2612.25172"
+    },
+    {
+      "arxiv_id": "2612.26245v1",
+      "title": "Dynamical low-rank approximation for the 3D incompressible Navier-Stokes equations on staggered grids",
+      "authors": [
+        "Benjamin Carrel",
+        "Jan Kren"
+      ],
+      "link": "https://arxiv.org/abs/2612.26245"
+    },
+    {
+      "arxiv_id": "2612.26166v1",
+      "title": "Bound-preserving Adaptive Moving-mesh Path-conservative Central-upwind Scheme for Two-dimensional Hyperbolic Systems with Non-conservative Products: General Formulation and Application to Two-medium Flows",
+      "authors": [
+        "Yaguang Gu",
+        "Mengqing Liu"
+      ],
+      "link": "https://arxiv.org/abs/2612.26166"
+    },
+    {
+      "arxiv_id": "2612.26403v1",
+      "title": "Global-in-time energy stability analysis for a second-order accurate exponential time differencing Runge--Kutta scheme for the epitaxial growth model with slope selection",
+      "authors": [
+        "Yuanyi Sheng",
+        "Xiao Li"
+      ],
+      "link": "https://arxiv.org/abs/2612.26403"
+    },
+    {
+      "arxiv_id": "2612.25923v1",
+      "title": "Error Estimates of the Morley Finite Element Method for Nonlinear Plates with Stretching-Bending Blended Energy",
+      "authors": [
+        "Yimi Ai",
+        "Shuo Yang",
+        "Yi Zhu"
+      ],
+      "link": "https://arxiv.org/abs/2612.25923"
+    },
+    {
+      "arxiv_id": "2612.26408v1",
+      "title": "An Entropy Stable Split-Form DGSEM for the Rotating Reference Frame Compressible Navier-Stokes Equations",
+      "authors": [
+        "Abbas Ballout",
+        "Oscar A. Marino",
+        "Gonzalo Rubio",
+        "Linyang Zhu",
+        "Esteban Ferrer"
+      ],
+      "link": "https://arxiv.org/abs/2612.26408"
+    },
+    {
+      "arxiv_id": "2612.26407v1",
+      "title": "A Fully Discrete Energy-Stable Finite Volume Scheme Based on the DRLM Framework for Incompressible Viscoelastic Flows",
+      "authors": [
+        "Yingxia Xiao",
+        "Yan Yu",
+        "Yong Wang",
+        "Changjuan Zhang"
+      ],
+      "link": "https://arxiv.org/abs/2612.26407"
+    },
+    {
+      "arxiv_id": "2612.26602v1",
+      "title": "A solution strategy for multiple simulations in data inversion: application to electrical resistivity tomography",
+      "authors": [
+        "Baptiste Cellier-Valencia",
+        "J\\'er\\^ome Droniou",
+        "Delphine Roubinet"
+      ],
+      "link": "https://arxiv.org/abs/2612.26602"
+    },
+    {
+      "arxiv_id": "2612.25594v1",
+      "title": "An arbitrary-order effective medium equation for the one-dimensional linear wave equation with periodic coefficients",
+      "authors": [
+        "Lajos L\\'oczi",
+        "David I. Ketcheson"
+      ],
+      "link": "https://arxiv.org/abs/2612.25594"
+    },
+    {
+      "arxiv_id": "2612.25788v1",
+      "title": "A Mass-Conserving Random Feature Method with Augmented Moving Interfaces for Hyperbolic Conservation Laws",
+      "authors": [
+        "Siyuan Lang",
+        "Zhiyue Zhang",
+        "Baoshan Wang",
+        "Wai Sun Don"
+      ],
+      "link": "https://arxiv.org/abs/2612.25788"
+    },
+    {
+      "arxiv_id": "2612.26426v1",
+      "title": "A fast prewavelet method for the integral fractional Laplacian",
+      "authors": [
+        "Yihanqi Hu",
+        "Yuwen Li"
+      ],
+      "link": "https://arxiv.org/abs/2612.26426"
+    },
+    {
+      "arxiv_id": "2612.26094v1",
+      "title": "$h$-Adaptive Robust Variational Physics Informed Neural Networks",
+      "authors": [
+        "Maciej Paszy\\'nski",
+        "Olha Titova",
+        "Marcin {\\L}o\\'s"
+      ],
+      "link": "https://arxiv.org/abs/2612.26094"
+    }
+  ]
+}

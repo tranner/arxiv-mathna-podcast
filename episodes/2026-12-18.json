@@ -1,0 +1,159 @@
+{
+  "date": "2026-12-18",
+  "title": "arXiv Numerical Analysis Daily (Beta) \u2014 2026-12-18",
+  "duration_seconds": 834.134,
+  "deep_dive": [
+    {
+      "arxiv_id": "2612.28121v1",
+      "title": "Arbitrarily high-order Runge--Kutta methods with exact mesh equidistribution and energy stability for geometric flows of curves",
+      "authors": [
+        "Lei Cui",
+        "Gengen Zhang"
+      ],
+      "link": "https://arxiv.org/abs/2612.28121"
+    },
+    {
+      "arxiv_id": "2612.27643v1",
+      "title": "Well-posed boundary conditions for the two-dimensional Serre equations",
+      "authors": [
+        "Kenny Wiratama",
+        "Kenneth Duru",
+        "Stephen Roberts",
+        "Yunho Kim"
+      ],
+      "link": "https://arxiv.org/abs/2612.27643"
+    },
+    {
+      "arxiv_id": "2612.27509v1",
+      "title": "Skeleton Approximation and Energy Bounds for Thin Networks",
+      "authors": [
+        "Mukul Dwivedi",
+        "Andreas Rupp"
+      ],
+      "link": "https://arxiv.org/abs/2612.27509"
+    }
+  ],
+  "roundup": [
+    {
+      "arxiv_id": "2612.28155v1",
+      "title": "A Fully Decoupled, Linearly Convergent Primal-Dual Hybrid Gradient Solver for the Cahn-Hilliard Equation with Flory-Huggins Potential",
+      "authors": [
+        "Heyan Zhu",
+        "Hao Wu",
+        "Wenbin Chen"
+      ],
+      "link": "https://arxiv.org/abs/2612.28155"
+    },
+    {
+      "arxiv_id": "2612.29053v1",
+      "title": "NePO: Matrix-Free Multilevel Preconditioning and Learned Optimization for Injective Surface Parameterization",
+      "authors": [
+        "Leyi Zhu"
+      ],
+      "link": "https://arxiv.org/abs/2612.29053"
+    },
+    {
+      "arxiv_id": "2612.27993v1",
+      "title": "Parameter-robust residual minimisation methods for fully mixed poroelasticity",
+      "authors": [
+        "Sergio Carrasco",
+        "Syed Zaid Ali Syed Mudzhar",
+        "Sergio Rojas",
+        "Ricardo Ruiz-Baier"
+      ],
+      "link": "https://arxiv.org/abs/2612.27993"
+    },
+    {
+      "arxiv_id": "2612.27629v1",
+      "title": "Solving the Inverse Problem for the Bloch--McConnell Equations in Quantitative CEST MRI",
+      "authors": [
+        "Chu Chen",
+        "Raymond H. Chan",
+        "Graham Treece",
+        "Kannie W. Y. Chan",
+        "Carola-Bibiane Sch\\\"onlieb",
+        "Davide Murari"
+      ],
+      "link": "https://arxiv.org/abs/2612.27629"
+    },
+    {
+      "arxiv_id": "2612.27297v1",
+      "title": "Mixed Pressure--Displacement Finite-Volume Solid Mechanics: Algebraically Monolithic Formulations with Generalised Pressure Stabilisation and Jacobian-Free Newton--Krylov Solution",
+      "authors": [
+        "Aaron Mullen-Hales",
+        "Pablo Castrillo",
+        "Philip Cardiff"
+      ],
+      "link": "https://arxiv.org/abs/2612.27297"
+    },
+    {
+      "arxiv_id": "2612.27771v1",
+      "title": "Error Estimates for Line Integrals of Mimetically Interpolated Vector Fields on Two-Dimensional Quadrilateral Meshes",
+      "authors": [
+        "Alexander Pletzer",
+        "Timothy C. Andrews"
+      ],
+      "link": "https://arxiv.org/abs/2612.27771"
+    },
+    {
+      "arxiv_id": "2612.27303v1",
+      "title": "Semi-Implicit Co-Simulation of Multibody and Finite Element Systems with History-Dependent Material Models",
+      "authors": [
+        "Mascha Niemeyer",
+        "Laurenz Stellmach",
+        "Elmar Woschke",
+        "Daniel Juhre"
+      ],
+      "link": "https://arxiv.org/abs/2612.27303"
+    },
+    {
+      "arxiv_id": "2612.27543v1",
+      "title": "Dual-Wind Discontinuous Galerkin Method for an elliptic optimal control Problem with a convection-dominated state equation",
+      "authors": [
+        "Satyajith Bommana Boyana",
+        "Tom Lewis",
+        "Sijing Liu",
+        "Yi Zhang"
+      ],
+      "link": "https://arxiv.org/abs/2612.27543"
+    },
+    {
+      "arxiv_id": "2612.28903v1",
+      "title": "Properties of orthogonal projections into high-order Crouzeix-Raviart finite element spaces",
+      "authors": [
+        "Nis-Erik Bohne"
+      ],
+      "link": "https://arxiv.org/abs/2612.28903"
+    },
+    {
+      "arxiv_id": "2612.28925v1",
+      "title": "An equilibrated a posteriori error estimator for the biharmonic eigenvalue problem",
+      "authors": [
+        "Joscha Gedicke",
+        "Stephanie Zacharias"
+      ],
+      "link": "https://arxiv.org/abs/2612.28925"
+    },
+    {
+      "arxiv_id": "2612.27461v1",
+      "title": "Gmsh 5: fast, parallel and robust mesh generation on exact and discrete geometries",
+      "authors": [
+        "Christophe Geuzaine",
+        "Jean-Fran\\c{c}ois Remacle"
+      ],
+      "link": "https://arxiv.org/abs/2612.27461"
+    },
+    {
+      "arxiv_id": "2612.27405v1",
+      "title": "Variationally partitioned Runge-Kutta methods for Lagrangian field theories. Part I: Invertible coefficient matrices",
+      "authors": [
+        "Tengman Wang",
+        "Rodrigo T. Sato Mart\\'in de Almagro",
+        "Oscar Cosserat",
+        "David Mart\\'in de Diego",
+        "Sigrid Leyendecker"
+      ],
+      "link": "https://arxiv.org/abs/2612.27405"
+    }
+  ]
+}
