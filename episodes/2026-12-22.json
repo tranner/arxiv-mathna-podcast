@@ -1,0 +1,159 @@
+{
+  "date": "2026-12-22",
+  "title": "arXiv Numerical Analysis Daily (Beta) \u2014 2026-12-22",
+  "duration_seconds": 761.231,
+  "deep_dive": [
+    {
+      "arxiv_id": "2612.34144v1",
+      "title": "An enthalpy-conservative mixed finite element method for the Stefan problem on moving meshes",
+      "authors": [
+        "Zijie Chen",
+        "Si Xiao"
+      ],
+      "link": "https://arxiv.org/abs/2612.34144"
+    },
+    {
+      "arxiv_id": "2612.33240v1",
+      "title": "Error Analysis of the Neural Network Basis Method for Elliptic Problems on Hypersurfaces",
+      "authors": [
+        "Xing Guo",
+        "Jianguo Huang",
+        "Jiongduo Xie"
+      ],
+      "link": "https://arxiv.org/abs/2612.33240"
+    },
+    {
+      "arxiv_id": "2612.32029v1",
+      "title": "Large-box Fourier spectral approximation of the 3D Navier-Stokes equations on $\\mathbb{R}^3$",
+      "authors": [
+        "Ling-Bing He",
+        "Buyang Li",
+        "Li Xu",
+        "Fangyan Yao"
+      ],
+      "link": "https://arxiv.org/abs/2612.32029"
+    }
+  ],
+  "roundup": [
+    {
+      "arxiv_id": "2612.32539v1",
+      "title": "Symmetry and positive definiteness of a two-fluid finite-volume method based on geometric moments",
+      "authors": [
+        "Louis Libat",
+        "Can Sel\\c{c}uk",
+        "Eric Ch\\'enier",
+        "Vincent Le Chenadec"
+      ],
+      "link": "https://arxiv.org/abs/2612.32539"
+    },
+    {
+      "arxiv_id": "2612.31949v1",
+      "title": "Preconditioning Hyperelasticity and Elastoplasticity in Porous Microstructures",
+      "authors": [
+        "Kangan Li",
+        "Tahmid Rakin Siddiqui",
+        "Yashar Mehmani"
+      ],
+      "link": "https://arxiv.org/abs/2612.31949"
+    },
+    {
+      "arxiv_id": "2612.33122v1",
+      "title": "Pointwise Uniform Error Bounds for Self-Adjoint Reformulations of a 2D Interior Turning Point Problem with Discontinuous Convection",
+      "authors": [
+        "Shallu",
+        "Sudipto Chowdhury",
+        "Vikas Gupta"
+      ],
+      "link": "https://arxiv.org/abs/2612.33122"
+    },
+    {
+      "arxiv_id": "2612.33784v1",
+      "title": "A second order, fully semi-Lagrangian method for the Navier--Stokes equations",
+      "authors": [
+        "Elisa Calzola",
+        "Elisabetta Carlini",
+        "Roberto Ferretti",
+        "Luca Bonaventura"
+      ],
+      "link": "https://arxiv.org/abs/2612.33784"
+    },
+    {
+      "arxiv_id": "2612.35031v1",
+      "title": "Spectrally Localized Randomized Neural Trial Spaces for Multiscale PDEs",
+      "authors": [
+        "Jingbo Sun",
+        "Shuxing Cao",
+        "Fei Wang"
+      ],
+      "link": "https://arxiv.org/abs/2612.35031"
+    },
+    {
+      "arxiv_id": "2612.35305v1",
+      "title": "Neural Subdomain Solvers for Schwarz Methods: A Study of Generalization and Convergence",
+      "authors": [
+        "Yujie Gong",
+        "Axel Klawonn",
+        "Martin Lanser",
+        "Janine Weber-Hamacher"
+      ],
+      "link": "https://arxiv.org/abs/2612.35305"
+    },
+    {
+      "arxiv_id": "2612.32354v1",
+      "title": "Kernel-compatible localization of equilibrated error estimators",
+      "authors": [
+        "Dietmar Gallistl",
+        "Yuwen Li",
+        "Zhen Liu"
+      ],
+      "link": "https://arxiv.org/abs/2612.32354"
+    },
+    {
+      "arxiv_id": "2612.32845v1",
+      "title": "Directional Derivative Superconvergence of Symmetric Interior Penalty Galerkin Method",
+      "authors": [
+        "Zhuhan Jiang",
+        "Zhimin Zhang"
+      ],
+      "link": "https://arxiv.org/abs/2612.32845"
+    },
+    {
+      "arxiv_id": "2612.33532v1",
+      "title": "Numerical methods for elliptic equations in double-divergence form",
+      "authors": [
+        "Edgard A. Pimentel"
+      ],
+      "link": "https://arxiv.org/abs/2612.33532"
+    },
+    {
+      "arxiv_id": "2612.34051v1",
+      "title": "Nearfield evaluation of BEM potentials",
+      "authors": [
+        "Rafael Dorigo",
+        "Joachim Sch\\\"oberl",
+        "Lucy Weggler"
+      ],
+      "link": "https://arxiv.org/abs/2612.34051"
+    },
+    {
+      "arxiv_id": "2612.33358v1",
+      "title": "EQUIP: Towards a Diffusion Foundation Model for PDEs under Partial Observations",
+      "authors": [
+        "Davide Gallon",
+        "Philippe von Wurstemberger"
+      ],
+      "link": "https://arxiv.org/abs/2612.33358"
+    },
+    {
+      "arxiv_id": "2612.34017v1",
+      "title": "An Efficient Implementation of Linearized ADMM for the Dynamic Schr\\\"odinger Bridge Problem",
+      "authors": [
+        "Emmanuel Gil Torres",
+        "Yuan Gao",
+        "Rongjie Lai",
+        "Xiangxiong Zhang"
+      ],
+      "link": "https://arxiv.org/abs/2612.34017"
+    }
+  ]
+}
