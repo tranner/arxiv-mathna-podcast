@@ -1,0 +1,168 @@
+{
+  "date": "2026-12-24",
+  "title": "arXiv Numerical Analysis Daily (Beta) \u2014 2026-12-24",
+  "duration_seconds": 762.03,
+  "deep_dive": [
+    {
+      "arxiv_id": "2612.39509v1",
+      "title": "An adaptive cut finite element method for two-phase flow with surface tension and bending forces",
+      "authors": [
+        "Nanna Berre",
+        "Eric Neiva",
+        "Andr\\'e Massing"
+      ],
+      "link": "https://arxiv.org/abs/2612.39509"
+    },
+    {
+      "arxiv_id": "2612.39554v1",
+      "title": "A cut finite element method for fourth-order geometric curvature flows",
+      "authors": [
+        "Nanna Berre",
+        "Eric Neiva",
+        "Andr\\'e Massing"
+      ],
+      "link": "https://arxiv.org/abs/2612.39554"
+    },
+    {
+      "arxiv_id": "2612.39499v1",
+      "title": "Smolyak is sharp in the uniform norm: Gelfand widths and best hyperbolic cross approximation of mixed H\\\"older-Zygmund spaces",
+      "authors": [
+        "Bernd K\\\"a{\\ss}emodel",
+        "Kateryna Pozharska",
+        "Tino Ullrich"
+      ],
+      "link": "https://arxiv.org/abs/2612.39499"
+    }
+  ],
+  "roundup": [
+    {
+      "arxiv_id": "2612.38285v1",
+      "title": "Shape calculus for unfitted discretisations on manifolds",
+      "authors": [
+        "Jordi Manyer",
+        "Zachary J. Wegert"
+      ],
+      "link": "https://arxiv.org/abs/2612.38285"
+    },
+    {
+      "arxiv_id": "2612.37841v1",
+      "title": "Fast electromechanical surrogates reveal how ventricular morphology shapes cardiac function",
+      "authors": [
+        "Caterina Balzotti",
+        "Pau Bertran-Trulls",
+        "Jos\\'e Mar\\'ia Pozo",
+        "Yago Trias-Vila",
+        "Dimitrios Lialios",
+        "Pablo Gonzalez-Martin",
+        "Francesc Carreras",
+        "Mariano V\\'azquez",
+        "Alberto Zingaro"
+      ],
+      "link": "https://arxiv.org/abs/2612.37841"
+    },
+    {
+      "arxiv_id": "2612.39058v1",
+      "title": "Removable Singularities for an $H^2$-conforming Formulation of the Cahn--Hilliard Equation Using the Virtual Element Method",
+      "authors": [
+        "Anders Dedner",
+        "Jimmy Kornelije Gunnarsson",
+        "Robert Kl\\\"ofkorn"
+      ],
+      "link": "https://arxiv.org/abs/2612.39058"
+    },
+    {
+      "arxiv_id": "2612.38781v1",
+      "title": "A numerical approach for locally minimizing isoperimetric partitions",
+      "authors": [
+        "Lia Bronsard",
+        "Matthieu Dolbeault",
+        "Thanh Truc Huynh",
+        "Dominik Stantejsky"
+      ],
+      "link": "https://arxiv.org/abs/2612.38781"
+    },
+    {
+      "arxiv_id": "2612.39212v1",
+      "title": "Cut finite element methods for Maxwell's equations and the role of boundary condition treatment",
+      "authors": [
+        "Sebastian Myrb\\\"ack",
+        "Erik Nilsson",
+        "Sara Zahedi"
+      ],
+      "link": "https://arxiv.org/abs/2612.39212"
+    },
+    {
+      "arxiv_id": "2612.39479v1",
+      "title": "Space-time Least Squares for Evolution Equations with Boundary Data",
+      "authors": [
+        "Robin Smeets"
+      ],
+      "link": "https://arxiv.org/abs/2612.39479"
+    },
+    {
+      "arxiv_id": "2612.39432v1",
+      "title": "Finite Difference Based Numerics-Informed Neural Networks for the Heat Equation",
+      "authors": [
+        "George Chumbipuma",
+        "Adrian Celaya",
+        "Beatrice Riviere"
+      ],
+      "link": "https://arxiv.org/abs/2612.39432"
+    },
+    {
+      "arxiv_id": "2612.37814v1",
+      "title": "A Localized Orthogonal Decomposition Method for Parabolic Mixed-Dimensional Problems",
+      "authors": [
+        "Axel M{\\aa}lqvist",
+        "Malin Mosquera",
+        "Anna Persson"
+      ],
+      "link": "https://arxiv.org/abs/2612.37814"
+    },
+    {
+      "arxiv_id": "2612.38973v1",
+      "title": "Derivative-based dimension reduction for uncertainty quantification",
+      "authors": [
+        "Tiangang Cui",
+        "Olivier Zahm"
+      ],
+      "link": "https://arxiv.org/abs/2612.38973"
+    },
+    {
+      "arxiv_id": "2612.38156v1",
+      "title": "A Solution Landscape Method for Reconstructing Diffraction Gratings at a Single Wavenumber and Incidence Angle",
+      "authors": [
+        "Zhihao Sheng",
+        "Lei Zhang",
+        "Qiuyu Zheng",
+        "Xiangcheng Zheng"
+      ],
+      "link": "https://arxiv.org/abs/2612.38156"
+    },
+    {
+      "arxiv_id": "2612.38299v1",
+      "title": "Optimization-free high-order three-scale randomized neural network method for dynamic heat conduction simulation of hierarchically composite structures",
+      "authors": [
+        "Hao Dong",
+        "Hang Yang",
+        "Jiale Linghu",
+        "Fei Wang",
+        "Yufeng Nie",
+        "Junzhi Cui"
+      ],
+      "link": "https://arxiv.org/abs/2612.38299"
+    },
+    {
+      "arxiv_id": "2612.38652v1",
+      "title": "An adaptive entropy-weighted sequential quadratic Hamiltonian optimization framework for nonlinear viscoelastic photoacoustic tomography",
+      "authors": [
+        "Madhu Gupta",
+        "Anwesa Dey",
+        "Prapti Tala",
+        "M. Farooq Wahab",
+        "Souvik Roy"
+      ],
+      "link": "https://arxiv.org/abs/2612.38652"
+    }
+  ]
+}

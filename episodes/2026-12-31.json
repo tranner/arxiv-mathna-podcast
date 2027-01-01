@@ -1,0 +1,158 @@
+{
+  "date": "2026-12-31",
+  "title": "arXiv Numerical Analysis Daily (Beta) \u2014 2026-12-31",
+  "duration_seconds": 742.169,
+  "deep_dive": [
+    {
+      "arxiv_id": "2612.48411v1",
+      "title": "Patch stabilization for cut finite element method with large polynomial degrees",
+      "authors": [
+        "Buyang Li",
+        "Guotao Lin"
+      ],
+      "link": "https://arxiv.org/abs/2612.48411"
+    },
+    {
+      "arxiv_id": "2612.48445v1",
+      "title": "Mixed finite element discretizations and BDDC preconditioners for the extracellular--membrane--intracellular model",
+      "authors": [
+        "Hanyu Chu",
+        "Miroslav Kuchta",
+        "Luca Franco Pavarino",
+        "Stefano Zampini"
+      ],
+      "link": "https://arxiv.org/abs/2612.48445"
+    },
+    {
+      "arxiv_id": "2612.47581v1",
+      "title": "Robust $H(\\mathrm{div})$-Conforming Splitting Schemes for the Incompressible Navier--Stokes Equations",
+      "authors": [
+        "Natalia Nebulishvili",
+        "Dominik T. Still",
+        "Katharina Kormann",
+        "Martin Kronbichler",
+        "Wolfgang A. Wall",
+        "Richard Schussnig"
+      ],
+      "link": "https://arxiv.org/abs/2612.47581"
+    }
+  ],
+  "roundup": [
+    {
+      "arxiv_id": "2612.49000v1",
+      "title": "Shape optimization of waveguide junctions with Boundary Integral Neural Networks",
+      "authors": [
+        "Mehdi Elasmi",
+        "Tim Laufer",
+        "Nilo Schwencke",
+        "Willy D\\\"orfler"
+      ],
+      "link": "https://arxiv.org/abs/2612.49000"
+    },
+    {
+      "arxiv_id": "2612.48710v1",
+      "title": "A variational formulation of the hierarchical Poincar\\'e-Steklov method",
+      "authors": [
+        "Per-Gunnar Martinsson",
+        "Mats G. Larson"
+      ],
+      "link": "https://arxiv.org/abs/2612.48710"
+    },
+    {
+      "arxiv_id": "2612.49097v1",
+      "title": "Provably stable open boundaries for shallow water flows over variable bathymetry",
+      "authors": [
+        "Andrew R. Winters"
+      ],
+      "link": "https://arxiv.org/abs/2612.49097"
+    },
+    {
+      "arxiv_id": "2612.48801v1",
+      "title": "Stability Analysis and Finite Volume Approximation of Non-Isothermal Incompressible Viscoelastic Flows in Bounded Domains",
+      "authors": [
+        "Changjuan Zhang",
+        "Yong Wang",
+        "Wenpei Wu"
+      ],
+      "link": "https://arxiv.org/abs/2612.48801"
+    },
+    {
+      "arxiv_id": "2612.48871v1",
+      "title": "Random Batch Method for System with Signal-Dependent Diffusion: Convergence Rate and Solution Behavior",
+      "authors": [
+        "Jingyuan Hu",
+        "Yueying Yang",
+        "Li Chen",
+        "Zhiwen Zhang"
+      ],
+      "link": "https://arxiv.org/abs/2612.48871"
+    },
+    {
+      "arxiv_id": "2612.47667v1",
+      "title": "Improved singular Zienkiewicz elements in arbitrary dimension",
+      "authors": [
+        "Tairui Bei",
+        "Yuwen Li"
+      ],
+      "link": "https://arxiv.org/abs/2612.47667"
+    },
+    {
+      "arxiv_id": "2612.47755v1",
+      "title": "Uniform exponential decay property of a fully discrete FD approximation to variable coefficients 1-d wave equation with boundary damping",
+      "authors": [
+        "Rashmita Baruah",
+        "P. Danumjaya",
+        "Anil Kumar",
+        "Amiya Kumar Pani"
+      ],
+      "link": "https://arxiv.org/abs/2612.47755"
+    },
+    {
+      "arxiv_id": "2612.48621v1",
+      "title": "Enhancing Eigenvalue Approximation by Continuous Interior Penalty Finite Element Method",
+      "authors": [
+        "Yuhang Zi",
+        "Haijun Wu"
+      ],
+      "link": "https://arxiv.org/abs/2612.48621"
+    },
+    {
+      "arxiv_id": "2612.47355v1",
+      "title": "A propagation condition for uniform boundary observability of semi-discrete wave equations in one dimension",
+      "authors": [
+        "Ahmet Kaan Aydin"
+      ],
+      "link": "https://arxiv.org/abs/2612.47355"
+    },
+    {
+      "arxiv_id": "2612.47767v1",
+      "title": "HX preconditioners for symmetric-matrix-valued problems in $H(\\operatorname{div})$ with applications to planar elasticity",
+      "authors": [
+        "Addison Cartmell",
+        "Jay Gopalakrishnan",
+        "Will Pazner"
+      ],
+      "link": "https://arxiv.org/abs/2612.47767"
+    },
+    {
+      "arxiv_id": "2612.47262v1",
+      "title": "The shape perturbation approach for microscopic geometrical random variations in the stochastic homogenization of elastic materials",
+      "authors": [
+        "Merlin Fallahpour",
+        "Helmut Harbrecht"
+      ],
+      "link": "https://arxiv.org/abs/2612.47262"
+    },
+    {
+      "arxiv_id": "2612.47479v1",
+      "title": "Propagate Till You Make It: Fine Shape Registration via Horizontal Random Walks in Shape Space",
+      "authors": [
+        "Shira Faigenbaum-Golovin",
+        "Alex Winn",
+        "Doug Boyer",
+        "Ingrid Daubechies"
+      ],
+      "link": "https://arxiv.org/abs/2612.47479"
+    }
+  ]
+}

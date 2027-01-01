@@ -1,0 +1,165 @@
+{
+  "date": "2026-12-29",
+  "title": "arXiv Numerical Analysis Daily (Beta) \u2014 2026-12-29",
+  "duration_seconds": 830.632,
+  "deep_dive": [
+    {
+      "arxiv_id": "2612.43764v1",
+      "title": "Energy-dissipative parametric local discontinuous Galerkin methods for mean curvature flow",
+      "authors": [
+        "Xiuhui Guo",
+        "Wei Jiang",
+        "Aozhou Li",
+        "Chunmei Su"
+      ],
+      "link": "https://arxiv.org/abs/2612.43764"
+    },
+    {
+      "arxiv_id": "2612.42485v1",
+      "title": "A geometric scalar auxiliary variable approach for geometric flows",
+      "authors": [
+        "Weizhu Bao",
+        "Yifei Li",
+        "Quan Zhao"
+      ],
+      "link": "https://arxiv.org/abs/2612.42485"
+    },
+    {
+      "arxiv_id": "2612.42947v1",
+      "title": "Discontinuous Galerkin finite element methods for the biharmonic problem with simply-supported boundary conditions",
+      "authors": [
+        "Shivani Mangal",
+        "Neela Nataraj"
+      ],
+      "link": "https://arxiv.org/abs/2612.42947"
+    }
+  ],
+  "roundup": [
+    {
+      "arxiv_id": "2612.41585v1",
+      "title": "A Phase-Field Method for Surface Grooving in Polycrystalline Thin Films",
+      "authors": [
+        "Yuchuan Yang",
+        "Selim Esedoglu"
+      ],
+      "link": "https://arxiv.org/abs/2612.41585"
+    },
+    {
+      "arxiv_id": "2612.44372v1",
+      "title": "Proximal Galerkin for Poroelastic Phase-Field Fracture",
+      "authors": [
+        "Sanghyun Lee",
+        "Brendan Keith",
+        "Thomas Wick"
+      ],
+      "link": "https://arxiv.org/abs/2612.44372"
+    },
+    {
+      "arxiv_id": "2612.42273v1",
+      "title": "An Efficient, Unconditionally Stable, and Optimally Convergent Partitioned Scheme for Blood Solute Dynamics",
+      "authors": [
+        "Md. Nurul Amin Sarker",
+        "Shahidul Islam",
+        "Muhammad Mohebujjaman",
+        "Md. Abdullah Al Mahbub"
+      ],
+      "link": "https://arxiv.org/abs/2612.42273"
+    },
+    {
+      "arxiv_id": "2612.43884v1",
+      "title": "Energy-stable discretisations for viscoelastic Cahn--Hilliard--Navier--Stokes models with unmatched densities and coupled elastic energies",
+      "authors": [
+        "Aaron Brunk",
+        "Dennis Trautwein"
+      ],
+      "link": "https://arxiv.org/abs/2612.43884"
+    },
+    {
+      "arxiv_id": "2612.43984v1",
+      "title": "Competing mechanisms in monopolar cardiac PFA modelling can reproduce experimentally observed asymmetric lesions",
+      "authors": [
+        "Argyrios Petras",
+        "Luca Pasini",
+        "Gerard Amoros-Figueras",
+        "Zoraida Moreno Weidmann",
+        "Aurel Neic",
+        "Tomas Garc{\\i}a-Sanchez",
+        "David Vilades Medel",
+        "Edward J. Vigmond",
+        "Antoni Ivorra",
+        "Jose M. Guerra",
+        "Luca Gerardo-Giorda"
+      ],
+      "link": "https://arxiv.org/abs/2612.43984"
+    },
+    {
+      "arxiv_id": "2612.42995v1",
+      "title": "Discontinuous Galerkin and $C^0$IP methods for semilinear problems in Smectic-A liquid crystals",
+      "authors": [
+        "Ruma R. Maity",
+        "Shivani Mangal",
+        "Neela Nataraj"
+      ],
+      "link": "https://arxiv.org/abs/2612.42995"
+    },
+    {
+      "arxiv_id": "2612.43092v1",
+      "title": "Variationally consistent coupling for non-matching isogeometric multi-patch discretizations",
+      "authors": [
+        "Jingya Li",
+        "Ye Ji",
+        "Hugo M. Verhelst",
+        "E. Harald van Brummelen",
+        "Matthias M\\\"oller"
+      ],
+      "link": "https://arxiv.org/abs/2612.43092"
+    },
+    {
+      "arxiv_id": "2612.43494v1",
+      "title": "Semi-direct method combined with boundary element method for linear elasticity equation in a ring domain",
+      "authors": [
+        "Lionel Ouya Ndjansi",
+        "Laurent Tchoualag",
+        "Jean Daniel Mukam",
+        "Antoine Tambue"
+      ],
+      "link": "https://arxiv.org/abs/2612.43494"
+    },
+    {
+      "arxiv_id": "2612.43973v1",
+      "title": "Residual-Stress Shielding in Brittle Fracture: A Configurational Phase-Field Framework with Diffuse Virtual Crack Extension",
+      "authors": [
+        "V. S. Maduri",
+        "K. B. Nakshatrala"
+      ],
+      "link": "https://arxiv.org/abs/2612.43973"
+    },
+    {
+      "arxiv_id": "2612.44443v1",
+      "title": "Flux-Oriented Micro--Macro Neural Galerkin Methods for Strongly Anisotropic Diffusion",
+      "authors": [
+        "Chen Cui"
+      ],
+      "link": "https://arxiv.org/abs/2612.44443"
+    },
+    {
+      "arxiv_id": "2612.42253v1",
+      "title": "High order asymptotic preserving IMEX-DG-FD-P scheme and stability analysis towards electric field for the semiconductor Boltzmann equations",
+      "authors": [
+        "Liang Pan",
+        "Yi Cai",
+        "Tao Xiong"
+      ],
+      "link": "https://arxiv.org/abs/2612.42253"
+    },
+    {
+      "arxiv_id": "2612.42504v1",
+      "title": "Stability of high-order explicit boundary integral methods for the heat equation",
+      "authors": [
+        "Haocheng Wang",
+        "Jun Wang"
+      ],
+      "link": "https://arxiv.org/abs/2612.42504"
+    }
+  ]
+}

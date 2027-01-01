@@ -1,0 +1,145 @@
+{
+  "date": "2026-12-01",
+  "title": "arXiv Numerical Analysis Daily (Beta) \u2014 2026-12-01",
+  "duration_seconds": 791.315,
+  "deep_dive": [
+    {
+      "arxiv_id": "2611.38783v1",
+      "title": "A Second-Order Original-Energy-Dissipative Convex Splitting and Balanced-Tree hp Spectral-Element Method for Thermodynamically Consistent Anisotropic Dendritic Solidification",
+      "authors": [
+        "Minghui Li",
+        "Zixian Liu",
+        "Shipeng Xu"
+      ],
+      "link": "https://arxiv.org/abs/2611.38783"
+    },
+    {
+      "arxiv_id": "2611.38449v1",
+      "title": "Exact long-time symmetry preservation in phase-field simulations: isotypic spectral schemes that are equivariant in floating-point arithmetic",
+      "authors": [
+        "Minghui Li",
+        "Zixian Liu"
+      ],
+      "link": "https://arxiv.org/abs/2611.38449"
+    },
+    {
+      "arxiv_id": "2611.41650v1",
+      "title": "Shape Holomorphy of the Maxwell Electric Field Integral Equation on Lipschitz Surfaces",
+      "authors": [
+        "Fernando Henr\\'iquez"
+      ],
+      "link": "https://arxiv.org/abs/2611.41650"
+    }
+  ],
+  "roundup": [
+    {
+      "arxiv_id": "2611.40978v1",
+      "title": "Instance optimality of a space-time adaptive Radau method",
+      "authors": [
+        "Michael Feischl",
+        "Benedikt Gr\\\"a{\\ss}le",
+        "David Niederkofler"
+      ],
+      "link": "https://arxiv.org/abs/2611.40978"
+    },
+    {
+      "arxiv_id": "2611.39919v1",
+      "title": "Hybridizable Discontinuous Galerkin Discretization of a Chemotactic Model of Multiple Sclerosis",
+      "authors": [
+        "Sivia Bertoluzza",
+        "Micol Pennacchio"
+      ],
+      "link": "https://arxiv.org/abs/2611.39919"
+    },
+    {
+      "arxiv_id": "2611.41290v1",
+      "title": "Energy-Compatible Finite Elements for Stochastic Nematic Liquid Crystals with Geometric Stratonovich Noise",
+      "authors": [
+        "Akash Ashirbad Panda"
+      ],
+      "link": "https://arxiv.org/abs/2611.41290"
+    },
+    {
+      "arxiv_id": "2611.38249v1",
+      "title": "The high activation energy limit of an equidiffusional flame model: rate of convergence and a convergent front-following scheme",
+      "authors": [
+        "Julian Fernandez Bonder"
+      ],
+      "link": "https://arxiv.org/abs/2611.38249"
+    },
+    {
+      "arxiv_id": "2611.40605v1",
+      "title": "BioFluxHDG: a MATLAB Framework for Reaction-Diffusion-Chemotaxis Simulations on Two-Dimensional Domains",
+      "authors": [
+        "Silvia Bertoluzza",
+        "Micol Pennacchio"
+      ],
+      "link": "https://arxiv.org/abs/2611.40605"
+    },
+    {
+      "arxiv_id": "2611.40709v1",
+      "title": "Diffusion Coefficient Identification in Source-Free Subdiffusion from a Single Terminal Observation",
+      "authors": [
+        "Fuchang Huo",
+        "Bangti Jin",
+        "Zhi Zhou"
+      ],
+      "link": "https://arxiv.org/abs/2611.40709"
+    },
+    {
+      "arxiv_id": "2611.41635v1",
+      "title": "Assessing computational methods for large eddy simulation through the spectrum of the residual",
+      "authors": [
+        "Erik Burman",
+        "Fabian Heimann"
+      ],
+      "link": "https://arxiv.org/abs/2611.41635"
+    },
+    {
+      "arxiv_id": "2611.38635v1",
+      "title": "Mesh-uniform residual convergence of ADMM for slope-selection epitaxy and the phase-field crystal equation",
+      "authors": [
+        "Peng Jiang",
+        "Tiao Lu"
+      ],
+      "link": "https://arxiv.org/abs/2611.38635"
+    },
+    {
+      "arxiv_id": "2611.40642v1",
+      "title": "Optimal approximation of stochastic fractional Helmholtz fields",
+      "authors": [
+        "Dong Qiu",
+        "Xiang Xu",
+        "Yue Zhao"
+      ],
+      "link": "https://arxiv.org/abs/2611.40642"
+    },
+    {
+      "arxiv_id": "2611.40835v1",
+      "title": "RePAlg: REcover Polynomial completeness ALGorithm for arbitrary polytopal basis functions",
+      "authors": [
+        "Stefano Berrone",
+        "Claudio Canuto",
+        "Moreno Pintore",
+        "Gioana Teora"
+      ],
+      "link": "https://arxiv.org/abs/2611.40835"
+    },
+    {
+      "arxiv_id": "2611.40979v1",
+      "title": "Error analysis of a conservative semi-Lagrangian scheme with higher-order interpolation for the one-dimensional advection--diffusion equation",
+      "authors": [
+        "Haruki Takemura"
+      ],
+      "link": "https://arxiv.org/abs/2611.40979"
+    },
+    {
+      "arxiv_id": "2611.38724v1",
+      "title": "A generalized ensemble-marginalized Kalman filter for semilinear time-dependent PDEs with noisy boundary conditions",
+      "authors": [
+        "Zaid Sawlan"
+      ],
+      "link": "https://arxiv.org/abs/2611.38724"
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-16",
+  "title": "arXiv Numerical Analysis Daily (Beta) \u2014 2026-12-16",
+  "duration_seconds": 901.08,
+  "deep_dive": [
+    {
+      "arxiv_id": "2612.19730v1",
+      "title": "A Curvature-Adaptive Parametric Finite Element Scheme for Mean Curvature Flow Based on the Onsager Variational Principle",
+      "authors": [
+        "Yihe Liu",
+        "Xiaoping Wang",
+        "Xianmin Xu"
+      ],
+      "link": "https://arxiv.org/abs/2612.19730"
+    },
+    {
+      "arxiv_id": "2612.22679v1",
+      "title": "Polytopal discontinuous Galerkin methods for the rotating shallow water equations on polygonal grids",
+      "authors": [
+        "Pedro S. Peixoto",
+        "Felipe A. V. B. Alves",
+        "Ivan Fumagalli",
+        "Paola F. Antonietti"
+      ],
+      "link": "https://arxiv.org/abs/2612.22679"
+    },
+    {
+      "arxiv_id": "2612.20494v1",
+      "title": "Parametric Mixed Finite Elements for Stokes Flow on Curved Domains",
+      "authors": [
+        "Daniele Boffi",
+        "Huiteng Li"
+      ],
+      "link": "https://arxiv.org/abs/2612.20494"
+    }
+  ],
+  "roundup": [
+    {
+      "arxiv_id": "2612.21241v1",
+      "title": "Analysis of an unfitted HDG method for the coupled linear elasticity/Stokes problem",
+      "authors": [
+        "Isaac Berm\\'udez",
+        "Jaime Manr\\'iquez",
+        "Manuel Solano"
+      ],
+      "link": "https://arxiv.org/abs/2612.21241"
+    },
+    {
+      "arxiv_id": "2612.19617v1",
+      "title": "Unconditionally Stable, Second Order in Time Threshold Dynamics in Three Dimensions",
+      "authors": [
+        "Jiajia Guo",
+        "Selim Esedoglu"
+      ],
+      "link": "https://arxiv.org/abs/2612.19617"
+    },
+    {
+      "arxiv_id": "2612.20222v1",
+      "title": "A Residual-Compatible Framework for Immersed Finite Element Methods for Interface Problems",
+      "authors": [
+        "So-Hsiang Chou"
+      ],
+      "link": "https://arxiv.org/abs/2612.20222"
+    },
+    {
+      "arxiv_id": "2612.21784v1",
+      "title": "Stability and diagonal correction of one-sided Nystr\\\"om discretizations by quadrature by expansion",
+      "authors": [
+        "Jiahua Xiang"
+      ],
+      "link": "https://arxiv.org/abs/2612.21784"
+    },
+    {
+      "arxiv_id": "2612.22107v1",
+      "title": "Multiphysics Optimization for Magnetic Refrigeration -- Part 1: Coupled Model and Derivatives for the Active Magnetic Regenerator",
+      "authors": [
+        "Boian Balouchev",
+        "Yusuf T. Elbadry",
+        "Melina Merkel",
+        "Klaus Roppert",
+        "Oliver Weeger",
+        "Sebastian Sch\\\"ops"
+      ],
+      "link": "https://arxiv.org/abs/2612.22107"
+    },
+    {
+      "arxiv_id": "2612.19408v1",
+      "title": "Robust and accurate physics-informed neural networks",
+      "authors": [
+        "Joseph Webb",
+        "Coralia Cartis"
+      ],
+      "link": "https://arxiv.org/abs/2612.19408"
+    },
+    {
+      "arxiv_id": "2612.20136v1",
+      "title": "SCOUT beyond the line: Semi-Lagrangian COnservative and Unconditionally sTable schemes for nonlinear advection-diffusion problems on two-dimensional domains",
+      "authors": [
+        "Silvia Preda"
+      ],
+      "link": "https://arxiv.org/abs/2612.20136"
+    },
+    {
+      "arxiv_id": "2612.21084v1",
+      "title": "Source regularization through projection in dual norms for nonconforming finite element discretizations",
+      "authors": [
+        "Ignacio Muga",
+        "Sergio Rojas",
+        "Kristoffer G. van der Zee",
+        "Patrick Vega"
+      ],
+      "link": "https://arxiv.org/abs/2612.21084"
+    },
+    {
+      "arxiv_id": "2612.21274v1",
+      "title": "Collocation with singular-weight moving least squares for boundary value problems: parity, stability and resonances",
+      "authors": [
+        "David Figueiras-Garcia"
+      ],
+      "link": "https://arxiv.org/abs/2612.21274"
+    },
+    {
+      "arxiv_id": "2612.22785v1",
+      "title": "The Aggregated Grid Finite Element Method for the Poisson Equation",
+      "authors": [
+        "Wei Leng"
+      ],
+      "link": "https://arxiv.org/abs/2612.22785"
+    },
+    {
+      "arxiv_id": "2612.20668v1",
+      "title": "Exponential convergence of $hp$ timestepping in space-time discretization of wave equations",
+      "authors": [
+        "Matteo Ferrari",
+        "Ilaria Perugia",
+        "Christoph Schwab"
+      ],
+      "link": "https://arxiv.org/abs/2612.20668"
+    },
+    {
+      "arxiv_id": "2612.19603v1",
+      "title": "Bayesian Recovery of Obstacle Geometry and Source Intensity from Passive Correlation Data",
+      "authors": [
+        "Zhiqi Sun",
+        "Yiwen Lin"
+      ],
+      "link": "https://arxiv.org/abs/2612.19603"
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "date": "2026-11-30",
+  "title": "arXiv Numerical Analysis Daily (Beta) \u2014 2026-11-30",
+  "duration_seconds": 706.586,
+  "deep_dive": [
+    {
+      "arxiv_id": "2611.37506v1",
+      "title": "CutFEM for bulk PDE-driven boundary motion described by a level-set function",
+      "authors": [
+        "Erik Burman",
+        "Buyang Li"
+      ],
+      "link": "https://arxiv.org/abs/2611.37506"
+    },
+    {
+      "arxiv_id": "2611.36607v1",
+      "title": "Skeleton-Stabilized CutIGA for the Stokes Problem",
+      "authors": [
+        "E. Harald van Brummelen",
+        "Mats G. Larson",
+        "Clemens V. Verhoosel",
+        "Hugo M. Verhelst"
+      ],
+      "link": "https://arxiv.org/abs/2611.36607"
+    },
+    {
+      "arxiv_id": "2611.36412v1",
+      "title": "Coercivity by Design: A Unified Approach to Parabolic Variational Formulations",
+      "authors": [
+        "Richard L\\\"oscher",
+        "Michael Reichelt"
+      ],
+      "link": "https://arxiv.org/abs/2611.36412"
+    }
+  ],
+  "roundup": [
+    {
+      "arxiv_id": "2611.37590v1",
+      "title": "Parallel Newton--Krylov Methods for 3D Free-Surface Flows under Strong Capillarity: A Lagrange Multiplier Approach",
+      "authors": [
+        "Tyler Benkley",
+        "Simone Deparis"
+      ],
+      "link": "https://arxiv.org/abs/2611.37590"
+    },
+    {
+      "arxiv_id": "2611.37547v1",
+      "title": "A porous media approximation for an obstacle immersed in a binary fluid governed by thermodynamically consistent Cahn--Hilliard/Navier--Stokes equations",
+      "authors": [
+        "Michael Hinze",
+        "Christian Kahle",
+        "John Sebastian H. Simon"
+      ],
+      "link": "https://arxiv.org/abs/2611.37547"
+    },
+    {
+      "arxiv_id": "2611.36318v1",
+      "title": "Model-Based Learning of Urban Crime Dynamics, Part I: Identifiability and Information Loss",
+      "authors": [
+        "Baoli Hao",
+        "Annalisa Quaini",
+        "Ming Zhong"
+      ],
+      "link": "https://arxiv.org/abs/2611.36318"
+    },
+    {
+      "arxiv_id": "2611.37056v1",
+      "title": "A Fully Decoupled Unified SAV-ZEC Finite Element Scheme for the Phase-Field Moving-Contact-Line Model",
+      "authors": [
+        "Xiangjun Meng",
+        "Hanlin Guo",
+        "Xuelian Bao"
+      ],
+      "link": "https://arxiv.org/abs/2611.37056"
+    },
+    {
+      "arxiv_id": "2611.35267v1",
+      "title": "A stabilized finite element formulation for investigating the influence of cerebrospinal fluid on wave propagation in brain MR elastography",
+      "authors": [
+        "Dimitrios C. Rodopoulos",
+        "Felipe Galarce",
+        "Alfonso Caiazzo",
+        "Ingolf Sack",
+        "Vasileios Vavourakis"
+      ],
+      "link": "https://arxiv.org/abs/2611.35267"
+    },
+    {
+      "arxiv_id": "2611.35926v1",
+      "title": "Coupled and fully decoupled approaches for a chemotaxis-type model of urban crime",
+      "authors": [
+        "Tim B\\\"{u}rchner",
+        "Baoli Hao",
+        "Yunhui He",
+        "Ming Zhong",
+        "Annalisa Quaini"
+      ],
+      "link": "https://arxiv.org/abs/2611.35926"
+    },
+    {
+      "arxiv_id": "2611.37311v1",
+      "title": "Efficiency and robustness of finite element discretizations and linearization strategies for the primal and dual $p$-Stokes problem",
+      "authors": [
+        "Andrea Munno",
+        "Jacopo Senoner",
+        "Michele Botti"
+      ],
+      "link": "https://arxiv.org/abs/2611.37311"
+    },
+    {
+      "arxiv_id": "2611.35837v1",
+      "title": "Hyperbolic relaxation of the multilayer non-hydrostatic system with layer-independent wave speeds, and an explicit staggered scheme with energy-preserving structure",
+      "authors": [
+        "Cipriano Escalante",
+        "Manuel J. Castro",
+        "Tom\\'as Morales de Luna"
+      ],
+      "link": "https://arxiv.org/abs/2611.35837"
+    },
+    {
+      "arxiv_id": "2611.36640v1",
+      "title": "Energy and Localization of Nonlinear Multiscale Manifold Methods",
+      "authors": [
+        "Mats G. Larson",
+        "Anna Persson"
+      ],
+      "link": "https://arxiv.org/abs/2611.36640"
+    },
+    {
+      "arxiv_id": "2611.37354v1",
+      "title": "Optimal Order Weak Error Estimates of a Full Discretization to Stochastic Allen-Cahn Equation with Nemytskii Type Diffusions",
+      "authors": [
+        "Minxing Zhang",
+        "Yongkui Zou",
+        "Yanzhao Cao"
+      ],
+      "link": "https://arxiv.org/abs/2611.37354"
+    },
+    {
+      "arxiv_id": "2611.37411v1",
+      "title": "Mitigating surrogate model error in inverse problems via generalised Bayesian inference",
+      "authors": [
+        "Hans Reimann",
+        "Simon Urbainczyk",
+        "Jonas Latz",
+        "Aretha L. Teckentrup"
+      ],
+      "link": "https://arxiv.org/abs/2611.37411"
+    },
+    {
+      "arxiv_id": "2611.36700v1",
+      "title": "Multiway Analysis and Uncertainty Quantification of Muscle Activation Patterns",
+      "authors": [
+        "Elizabeth Newman",
+        "Andrea Arnold",
+        "Daniela Calvetti",
+        "Erkki Somersalo"
+      ],
+      "link": "https://arxiv.org/abs/2611.36700"
+    }
+  ]
+}

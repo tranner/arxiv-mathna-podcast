@@ -1,0 +1,159 @@
+{
+  "date": "2026-12-25",
+  "title": "arXiv Numerical Analysis Daily (Beta) \u2014 2026-12-25",
+  "duration_seconds": 732.044,
+  "deep_dive": [
+    {
+      "arxiv_id": "2612.39879v1",
+      "title": "Numerical integration of geodesic shooting equations for invariant Sobolev metrics on curve and surface spaces",
+      "authors": [
+        "Samundra Regmi",
+        "Emmanuel Hartman",
+        "Andreas Mang",
+        "Nicolas Charon"
+      ],
+      "link": "https://arxiv.org/abs/2612.39879"
+    },
+    {
+      "arxiv_id": "2612.40973v1",
+      "title": "Strong space-time maximum-norm convergence of finite element approximations to the stochastic Allen-Cahn equation driven by space-time white noise",
+      "authors": [
+        "Haozheng Li",
+        "Binjie Li",
+        "Xiaoping Xie"
+      ],
+      "link": "https://arxiv.org/abs/2612.40973"
+    },
+    {
+      "arxiv_id": "2612.39973v1",
+      "title": "Homogenization Approaches on Variable Spatial Scales",
+      "authors": [
+        "Sebastian Krumscheid",
+        "Roland Maier",
+        "Felix Racz"
+      ],
+      "link": "https://arxiv.org/abs/2612.39973"
+    }
+  ],
+  "roundup": [
+    {
+      "arxiv_id": "2612.40428v1",
+      "title": "Structure-preserving scheme of a multi-component electro-hydro-thermodynamic model: energy stability, mass conservation, and hyperplane-link preservation",
+      "authors": [
+        "Haiyan Su",
+        "Kun Wang",
+        "Qihao You"
+      ],
+      "link": "https://arxiv.org/abs/2612.40428"
+    },
+    {
+      "arxiv_id": "2612.40934v1",
+      "title": "A unified Onsager framework for structure-preserving discretizations of dissipative systems",
+      "authors": [
+        "Xianmin Xu"
+      ],
+      "link": "https://arxiv.org/abs/2612.40934"
+    },
+    {
+      "arxiv_id": "2612.40828v1",
+      "title": "Accelerated Modeling of Elastic Lattice Structures using Discontinuous Galerkin Domain Decomposition Reduced Order Models",
+      "authors": [
+        "Axel Larsson",
+        "Seung Whan Chung",
+        "Youngsoo Choi",
+        "Sigrid Adriaenssens"
+      ],
+      "link": "https://arxiv.org/abs/2612.40828"
+    },
+    {
+      "arxiv_id": "2612.40032v1",
+      "title": "Global convex recovery of inclusion conductivities in electrical impedance tomography from finitely many electrodes",
+      "authors": [
+        "Kai Zhu",
+        "Min Zhong",
+        "Bastian Harrach"
+      ],
+      "link": "https://arxiv.org/abs/2612.40032"
+    },
+    {
+      "arxiv_id": "2612.40332v1",
+      "title": "Christoffel--Darboux Stabilized Polynomial Integrators",
+      "authors": [
+        "Xingjie Li",
+        "Stephen J. Thomas"
+      ],
+      "link": "https://arxiv.org/abs/2612.40332"
+    },
+    {
+      "arxiv_id": "2612.40747v1",
+      "title": "A dual correction approach to local $L^2$ bounded commuting projections and its application to multipatch spline finite elements",
+      "authors": [
+        "Martin Campos-Pinto",
+        "Alexander Hoffmann",
+        "Frederik Schnack"
+      ],
+      "link": "https://arxiv.org/abs/2612.40747"
+    },
+    {
+      "arxiv_id": "2612.40761v1",
+      "title": "Local $L^2$ bounded commuting projections for multipatch spline finite elements through interface corrections",
+      "authors": [
+        "Martin Campos-Pinto",
+        "Alexander Hoffmann",
+        "Frederik Schnack"
+      ],
+      "link": "https://arxiv.org/abs/2612.40761"
+    },
+    {
+      "arxiv_id": "2612.41339v1",
+      "title": "A stabilized empirical interpolation method",
+      "authors": [
+        "Yuwen Li",
+        "Yupeng Wang",
+        "Guozhi Zhang"
+      ],
+      "link": "https://arxiv.org/abs/2612.41339"
+    },
+    {
+      "arxiv_id": "2612.40342v1",
+      "title": "Dynamic Stochastic Finite Elements for Multivariate Material and Loading Uncertainty Using Time-Dependent Polynomial Chaos in Tensor-Train Format",
+      "authors": [
+        "Maxime Lacour",
+        "Guillaume Bal",
+        "Camilo I. Pinilla-Ramos",
+        "Norman A. Abrahamson"
+      ],
+      "link": "https://arxiv.org/abs/2612.40342"
+    },
+    {
+      "arxiv_id": "2612.40452v1",
+      "title": "Discrete Transparent Boundary Conditions for the Fokker-Planck Equation",
+      "authors": [
+        "Jasur Matrasulov",
+        "Karimjon Sabirov",
+        "Jambul Yusupov",
+        "Matthias Ehrhardt"
+      ],
+      "link": "https://arxiv.org/abs/2612.40452"
+    },
+    {
+      "arxiv_id": "2612.40690v1",
+      "title": "Convergence of diffusion synthetic acceleration in several space dimensions",
+      "authors": [
+        "Matthias Schlottbom"
+      ],
+      "link": "https://arxiv.org/abs/2612.40690"
+    },
+    {
+      "arxiv_id": "2612.40373v1",
+      "title": "Weak Error Estimates for Spectral Galerkin Approximation of Superlinear SPDEs with Multiplicative Noise",
+      "authors": [
+        "Minxing Zhang",
+        "Yongkui Zou",
+        "Zhihui Liu",
+        "Yanzhao Cao"
+      ],
+      "link": "https://arxiv.org/abs/2612.40373"
+    }
+  ]
+}

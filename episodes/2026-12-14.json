@@ -1,0 +1,162 @@
+{
+  "date": "2026-12-14",
+  "title": "arXiv Numerical Analysis Daily (Beta) \u2014 2026-12-14",
+  "duration_seconds": 812.068,
+  "deep_dive": [
+    {
+      "arxiv_id": "2612.17789v1",
+      "title": "Convergence of ALE interface tracking methods for fluid-structure interaction with a moving interface",
+      "authors": [
+        "Buyang Li",
+        "Qiqi Rao",
+        "Pengtao Sun"
+      ],
+      "link": "https://arxiv.org/abs/2612.17789"
+    },
+    {
+      "arxiv_id": "2612.18939v1",
+      "title": "Inf-sup Stability of Extended Cut Taylor-Hood Elements",
+      "authors": [
+        "Erik Burman",
+        "Anita Hansbo",
+        "Peter Hansbo",
+        "Mats G. Larson"
+      ],
+      "link": "https://arxiv.org/abs/2612.18939"
+    },
+    {
+      "arxiv_id": "2612.18741v1",
+      "title": "Nonlinear Multiscale Spectral Generalized Finite Element Method with Applications to Aerospace Composites",
+      "authors": [
+        "Jean B\\'en\\'ezech",
+        "Anne Reinarz",
+        "Linus Seelinger",
+        "Chupeng Ma",
+        "Robert Scheichl",
+        "Richard Butler"
+      ],
+      "link": "https://arxiv.org/abs/2612.18741"
+    }
+  ],
+  "roundup": [
+    {
+      "arxiv_id": "2612.18267v1",
+      "title": "Embedding structures in continua: nonlinear models and finite element discretizations",
+      "authors": [
+        "David Portillo",
+        "Ignacio Romero"
+      ],
+      "link": "https://arxiv.org/abs/2612.18267"
+    },
+    {
+      "arxiv_id": "2612.18800v1",
+      "title": "Solving inverse problems in solid mechanics using isogeometric and immersed discretizations by optimizing a discrete loss",
+      "authors": [
+        "Margarita Chasapi",
+        "Lucas Amoudruz",
+        "Petros Koumoutsakos"
+      ],
+      "link": "https://arxiv.org/abs/2612.18800"
+    },
+    {
+      "arxiv_id": "2612.18448v1",
+      "title": "The Longest-Edge Bisection Algorithm Can Violate the Maximum Angle Condition for Tetrahedral Finite Elements",
+      "authors": [
+        "Sergey Korotov",
+        "Michal Krizek"
+      ],
+      "link": "https://arxiv.org/abs/2612.18448"
+    },
+    {
+      "arxiv_id": "2612.17511v1",
+      "title": "A physics-informed neural network solver for isentropic Navier-Stokes flows",
+      "authors": [
+        "Tom\\'as Gandara",
+        "Ramon Codina",
+        "Joan Baiges"
+      ],
+      "link": "https://arxiv.org/abs/2612.17511"
+    },
+    {
+      "arxiv_id": "2612.18477v1",
+      "title": "A high-precision quadrature algorithm for the fractional Laplacian on anisotropic meshes in arbitrary dimension",
+      "authors": [
+        "Bj\\\"orn Bahr",
+        "Markus Faustmann",
+        "Jens Markus Melenk"
+      ],
+      "link": "https://arxiv.org/abs/2612.18477"
+    },
+    {
+      "arxiv_id": "2612.18074v1",
+      "title": "Apodized spectral method with energy stability for hyperbolic PDEs on smooth irregular domains",
+      "authors": [
+        "Changxiao Nigel Shen",
+        "Daniel Fortunato",
+        "Keaton J. Burns",
+        "Wim M. van Rees"
+      ],
+      "link": "https://arxiv.org/abs/2612.18074"
+    },
+    {
+      "arxiv_id": "2612.18386v1",
+      "title": "Numerical Analysis of Crank--Nicolson-Type Schemes for the Dissipative Rotating Gross--Pitaevskii Equation",
+      "authors": [
+        "Xueqing Teng",
+        "Wei Liu",
+        "Xu Qian"
+      ],
+      "link": "https://arxiv.org/abs/2612.18386"
+    },
+    {
+      "arxiv_id": "2612.18473v1",
+      "title": "Scale recovery and physical task fidelity in flow-field reconstruction from sparse observations",
+      "authors": [
+        "Yuran Wang",
+        "Lijie Ji",
+        "Jialiang Lu",
+        "Jean-Philippe Argaud",
+        "Zhenli Xu",
+        "Helin Gong"
+      ],
+      "link": "https://arxiv.org/abs/2612.18473"
+    },
+    {
+      "arxiv_id": "2612.18771v1",
+      "title": "Resolvent-Preconditioned Conformal Prediction for DeepONet Surrogates of Stochastic Partial Differential Equations under Distribution Shift",
+      "authors": [
+        "Huy Hoang Le",
+        "Kim-Anh Nguyen",
+        "Guang Lin"
+      ],
+      "link": "https://arxiv.org/abs/2612.18771"
+    },
+    {
+      "arxiv_id": "2612.18409v1",
+      "title": "Reconstruction of a time-dependent source in nonlinear subdiffusion from an integral measurement: well-posedness and behaviour near $t=0$",
+      "authors": [
+        "Nurbol Koshkarbayev",
+        "Karel Van Bockstal"
+      ],
+      "link": "https://arxiv.org/abs/2612.18409"
+    },
+    {
+      "arxiv_id": "2612.17618v1",
+      "title": "An efficient two-grid mixed finite element method for the Swift--Hohenberg equation",
+      "authors": [
+        "Quan Bui",
+        "Liet Vo"
+      ],
+      "link": "https://arxiv.org/abs/2612.17618"
+    },
+    {
+      "arxiv_id": "2612.17850v1",
+      "title": "A multilevel Hermite-type moving least squares method and its error bound",
+      "authors": [
+        "Sanpeng Zheng",
+        "Renzhong Feng"
+      ],
+      "link": "https://arxiv.org/abs/2612.17850"
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "date": "2026-12-21",
+  "title": "arXiv Numerical Analysis Daily (Beta) \u2014 2026-12-21",
+  "duration_seconds": 698.432,
+  "deep_dive": [
+    {
+      "arxiv_id": "2612.29949v1",
+      "title": "Boundary integral equations for multivalued director fields: Immersed bodies in 2D liquid crystals and active nematics",
+      "authors": [
+        "Carsen Grote",
+        "Thomas G. J. Chandler",
+        "Saverio E. Spagnolie"
+      ],
+      "link": "https://arxiv.org/abs/2612.29949"
+    },
+    {
+      "arxiv_id": "2612.30290v1",
+      "title": "A structure-preserving method for weakly anisotropic surface diffusion flow",
+      "authors": [
+        "Weijie Huang"
+      ],
+      "link": "https://arxiv.org/abs/2612.30290"
+    },
+    {
+      "arxiv_id": "2612.30121v1",
+      "title": "A second-order decoupled finite element method for Navier-Stokes with optimal fully discrete error estimates for both velocity and pressure",
+      "authors": [
+        "Shipeng Mao",
+        "Ruijie Xi",
+        "Mingyang Zhang"
+      ],
+      "link": "https://arxiv.org/abs/2612.30121"
+    }
+  ],
+  "roundup": [
+    {
+      "arxiv_id": "2612.30451v1",
+      "title": "Modified Constant Scalar Auxiliary Variable (CSAV) Approaches for Gradient Flows: Stability and Error Analysis",
+      "authors": [
+        "Ho Hei Tam",
+        "Kei Fong Lam"
+      ],
+      "link": "https://arxiv.org/abs/2612.30451"
+    },
+    {
+      "arxiv_id": "2612.30627v1",
+      "title": "Fast continental scale ice sheet inversion via high-rank Laguerre-Gaussian point spread function Hessian approximation",
+      "authors": [
+        "Nick Alger",
+        "Tucker Hartland",
+        "Srinivas Eswar",
+        "Noemi Petra",
+        "Omar Ghattas"
+      ],
+      "link": "https://arxiv.org/abs/2612.30627"
+    },
+    {
+      "arxiv_id": "2612.30550v1",
+      "title": "Dispersion analysis of linearly well-balanced finite-volume schemes for the 2D rotating shallow water equations on the sphere",
+      "authors": [
+        "A. Gonz\\'alez",
+        "M. J. Castro",
+        "J. Mac\\'ias"
+      ],
+      "link": "https://arxiv.org/abs/2612.30550"
+    },
+    {
+      "arxiv_id": "2612.30867v1",
+      "title": "Influence of the neural network architecture on the computation of SUPG stabilization parameters",
+      "authors": [
+        "Manoj Prakash"
+      ],
+      "link": "https://arxiv.org/abs/2612.30867"
+    },
+    {
+      "arxiv_id": "2612.30977v1",
+      "title": "Reduced order models for hydroelasticity problems on very large floating structures",
+      "authors": [
+        "Nicholas Mueller",
+        "Oriol Colom\\'es"
+      ],
+      "link": "https://arxiv.org/abs/2612.30977"
+    },
+    {
+      "arxiv_id": "2612.31296v1",
+      "title": "Zone-wise Free-Form Deformation and Orthogonal Autoencoders for Local Reduced-Order Modelling of Multi-Zone Parametrised Geometries: A Kernel Ridge Regression Comparison",
+      "authors": [
+        "Guglielmo Padula",
+        "Gianluigi Rozza"
+      ],
+      "link": "https://arxiv.org/abs/2612.31296"
+    },
+    {
+      "arxiv_id": "2612.29700v1",
+      "title": "Hamiltonian space-time finite element discretisations of the Kadomtsev-Petviashvili equation",
+      "authors": [
+        "James Jackaman"
+      ],
+      "link": "https://arxiv.org/abs/2612.29700"
+    },
+    {
+      "arxiv_id": "2612.29953v1",
+      "title": "The Aggregated Grid Finite Element Method for the Mixed Poisson Problem",
+      "authors": [
+        "Wei Leng"
+      ],
+      "link": "https://arxiv.org/abs/2612.29953"
+    },
+    {
+      "arxiv_id": "2612.30840v1",
+      "title": "An operator iteration method based on neural networks for solving elliptic problems to machine precision",
+      "authors": [
+        "Zhaodong Xu",
+        "Bai Long",
+        "Xiaoying Dai",
+        "Zhiqiang Sheng"
+      ],
+      "link": "https://arxiv.org/abs/2612.30840"
+    },
+    {
+      "arxiv_id": "2612.30878v1",
+      "title": "Residual-Correction Training for Finite Basis Physics-Informed Neural Networks (RC-FBPINNs): Parametric Helmholtz Problems with Perfectly Matched Layers",
+      "authors": [
+        "Victorita Dolean",
+        "Daria Hrebenshchykova",
+        "St\\'ephane Lanteri",
+        "Victor Michel-Dansac"
+      ],
+      "link": "https://arxiv.org/abs/2612.30878"
+    },
+    {
+      "arxiv_id": "2612.30605v1",
+      "title": "An implicit flux-corrected transport method for Richards' equation",
+      "authors": [
+        "Lars Dielmann",
+        "Dmitri Kuzmin",
+        "Christopher E. Kees"
+      ],
+      "link": "https://arxiv.org/abs/2612.30605"
+    },
+    {
+      "arxiv_id": "2612.30609v1",
+      "title": "An Improved Sum-of-Exponentials Method Based on Weighted Balanced Truncation for Fractional Viscoacoustic Wave Equations",
+      "authors": [
+        "Xu Guo",
+        "Yuhan Liao",
+        "Feng Wang",
+        "Yan Zhu"
+      ],
+      "link": "https://arxiv.org/abs/2612.30609"
+    }
+  ]
+}

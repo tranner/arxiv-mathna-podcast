@@ -1,0 +1,155 @@
+{
+  "date": "2026-12-10",
+  "title": "arXiv Numerical Analysis Daily (Beta) \u2014 2026-12-10",
+  "duration_seconds": 709.211,
+  "deep_dive": [
+    {
+      "arxiv_id": "2612.15052v1",
+      "title": "Geometric Surface Finite Elements",
+      "authors": [
+        "Valentin Vincent Neumann",
+        "Hanne Hardering",
+        "Simon Praetorius"
+      ],
+      "link": "https://arxiv.org/abs/2612.15052"
+    },
+    {
+      "arxiv_id": "2612.14058v1",
+      "title": "A semi-implicit method for 3D capsule dynamics",
+      "authors": [
+        "Ziyu Du",
+        "Joar Bagge",
+        "George Biros"
+      ],
+      "link": "https://arxiv.org/abs/2612.14058"
+    },
+    {
+      "arxiv_id": "2612.14226v1",
+      "title": "Integral equation methods for the heat equation in stationary and moving geometries",
+      "authors": [
+        "Jun Wang",
+        "Leslie Greengard",
+        "Shidong Jiang"
+      ],
+      "link": "https://arxiv.org/abs/2612.14226"
+    }
+  ],
+  "roundup": [
+    {
+      "arxiv_id": "2612.13951v1",
+      "title": "On the convergence of interface-augmented finite difference methods for elliptic interface problems",
+      "authors": [
+        "Han Zhou"
+      ],
+      "link": "https://arxiv.org/abs/2612.13951"
+    },
+    {
+      "arxiv_id": "2612.14285v1",
+      "title": "DMK-accelerated regularized quadrature for Laplace layer potentials in three dimensions",
+      "authors": [
+        "Shidong Jiang",
+        "Leslie Greengard"
+      ],
+      "link": "https://arxiv.org/abs/2612.14285"
+    },
+    {
+      "arxiv_id": "2612.15042v1",
+      "title": "Maximum-principle satisfying semi-discrete Active Flux methods for one-dimensional nonlocal conservation laws",
+      "authors": [
+        "Nikhil Manoj",
+        "Christian Klingenberg"
+      ],
+      "link": "https://arxiv.org/abs/2612.15042"
+    },
+    {
+      "arxiv_id": "2612.13967v1",
+      "title": "An integral collocation matrix method for continuous population models across saddle-node and Hopf bifurcations",
+      "authors": [
+        "Beyza Cetin",
+        "Jack Coleman",
+        "Md. Mutakabbir Khan"
+      ],
+      "link": "https://arxiv.org/abs/2612.13967"
+    },
+    {
+      "arxiv_id": "2612.15234v1",
+      "title": "Locally Refinable Discrete BGG Spline Complexes",
+      "authors": [
+        "Diogo C. Cabanas",
+        "Deepesh Toshniwal"
+      ],
+      "link": "https://arxiv.org/abs/2612.15234"
+    },
+    {
+      "arxiv_id": "2612.13776v1",
+      "title": "Landweber iteration with Nesterov acceleration for the sideways time-fractional advection--dispersion problem in a two-layer porous medium: certified bands and discrepancy-based stopping",
+      "authors": [
+        "Duc Toan Truong",
+        "Kiet Ho",
+        "Thanh Ngo Vo Ke",
+        "Le Thi Huong Que",
+        "Tran Nhat Luan"
+      ],
+      "link": "https://arxiv.org/abs/2612.13776"
+    },
+    {
+      "arxiv_id": "2612.14538v1",
+      "title": "Multigrid Method for Nonlocal Conservation Laws",
+      "authors": [
+        "Anika Beckers",
+        "Rinaldo M. Colombo"
+      ],
+      "link": "https://arxiv.org/abs/2612.14538"
+    },
+    {
+      "arxiv_id": "2612.14804v1",
+      "title": "Marginal-Compatible Dynamical Low-Rank Closure for Pseudo-Markovian Projection",
+      "authors": [
+        "No\\'e Stauffer",
+        "Hossein Gorji",
+        "Ivan Lunati"
+      ],
+      "link": "https://arxiv.org/abs/2612.14804"
+    },
+    {
+      "arxiv_id": "2612.15241v1",
+      "title": "A priori estimates and post-processing for the Continuous Galerkin method for hyperbolic systems",
+      "authors": [
+        "Silke Glas",
+        "Harald Monsuur"
+      ],
+      "link": "https://arxiv.org/abs/2612.15241"
+    },
+    {
+      "arxiv_id": "2612.14037v1",
+      "title": "Continuous data assimilation for the compressible Navier-Stokes equations",
+      "authors": [
+        "Megala Anandan",
+        "M\\'{a}ria Luk\\'{a}\\v{c}ov\\'{a}-Medvid'ov\\'{a}",
+        "Jiahui Zhang"
+      ],
+      "link": "https://arxiv.org/abs/2612.14037"
+    },
+    {
+      "arxiv_id": "2612.14826v1",
+      "title": "A Morton-Freudenthal-Kuhn space-filling curve for hybrid adaptive mesh refinement",
+      "authors": [
+        "Lukas Dreyer",
+        "Johannes Albrecht Holke",
+        "Sven Beuchler",
+        "Chiara Hergl"
+      ],
+      "link": "https://arxiv.org/abs/2612.14826"
+    },
+    {
+      "arxiv_id": "2612.14926v1",
+      "title": "Hann-Focused Shape and Robin Impedance Reconstruction from Single-Frequency Far-Field Data",
+      "authors": [
+        "Deyue Zhang",
+        "Huaian Diao",
+        "Weisheng Zhou"
+      ],
+      "link": "https://arxiv.org/abs/2612.14926"
+    }
+  ]
+}

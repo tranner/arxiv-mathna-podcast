@@ -1,0 +1,159 @@
+{
+  "date": "2026-12-08",
+  "title": "arXiv Numerical Analysis Daily (Beta) \u2014 2026-12-08",
+  "duration_seconds": 821.501,
+  "deep_dive": [
+    {
+      "arxiv_id": "2612.11422v1",
+      "title": "Unfitted space-time methods for the first-order wave system on moving domains",
+      "authors": [
+        "Erik Burman",
+        "Stefan Frei",
+        "Fabian Heimann",
+        "Jan Reichle"
+      ],
+      "link": "https://arxiv.org/abs/2612.11422"
+    },
+    {
+      "arxiv_id": "2612.11593v1",
+      "title": "A hyperelastic isogeometric formulation for prestrained cables: Application to chordae tendineae in heart valve dynamics",
+      "authors": [
+        "Keon Ho Kim",
+        "Monu Jaiswal",
+        "Michael S. Sacks",
+        "Josef Kiendl",
+        "Ming-Chen Hsu"
+      ],
+      "link": "https://arxiv.org/abs/2612.11593"
+    },
+    {
+      "arxiv_id": "2612.08601v1",
+      "title": "A GPU-Accelerated Non-Periodic Spectral Boundary Integral Equation Method for Three-Dimensional Earthquake-Cycle Simulations",
+      "authors": [
+        "Anubhav Roy",
+        "Federico Ciardo",
+        "Pierre Romanet"
+      ],
+      "link": "https://arxiv.org/abs/2612.08601"
+    }
+  ],
+  "roundup": [
+    {
+      "arxiv_id": "2612.10387v1",
+      "title": "An Optimally Convergent and Locking-Free Multiplier Method for Signorini-Tresca Frictional Contact Based on Strongly Symmetric Staggered Discontinuous Galerkin",
+      "authors": [
+        "Bohan Yang",
+        "Eric T. Chung"
+      ],
+      "link": "https://arxiv.org/abs/2612.10387"
+    },
+    {
+      "arxiv_id": "2612.08743v1",
+      "title": "A polynomial-corrected shifted boundary method for fully nonlinear wave-structure interaction simulations on non-conformal spectral elements",
+      "authors": [
+        "Jens Visbech",
+        "Allan P. Engsig-Karup",
+        "Harry B. Bingham",
+        "Mario Ricchiuto"
+      ],
+      "link": "https://arxiv.org/abs/2612.08743"
+    },
+    {
+      "arxiv_id": "2612.08706v1",
+      "title": "Physics-Informed Neural Networks for Field-Scale Groundwater Flow in Heterogeneous Aquifers: Multi-Scale Fourier Features and a Head-Stream Function Formulation",
+      "authors": [
+        "Yifei Zong",
+        "Alexandre M. Tartakovsky"
+      ],
+      "link": "https://arxiv.org/abs/2612.08706"
+    },
+    {
+      "arxiv_id": "2612.09711v1",
+      "title": "A comparison of four variants of staggered semi-implicit CG-DG schemes for incompressible and weakly compressible flows",
+      "authors": [
+        "Michael Dumbser"
+      ],
+      "link": "https://arxiv.org/abs/2612.09711"
+    },
+    {
+      "arxiv_id": "2612.10132v1",
+      "title": "Finite-volume schemes for the Porous-Medium Equation with non-local pressure",
+      "authors": [
+        "F\\'elix del Teso",
+        "David G\\'omez-Castro",
+        "Espen R. Jakobsen"
+      ],
+      "link": "https://arxiv.org/abs/2612.10132"
+    },
+    {
+      "arxiv_id": "2612.10483v1",
+      "title": "Sequential tangent-plane finite element method for coupled stochastic heat flows with competitive interactions and $L^2$ constraints",
+      "authors": [
+        "Agus L. Soenjaya"
+      ],
+      "link": "https://arxiv.org/abs/2612.10483"
+    },
+    {
+      "arxiv_id": "2612.11018v1",
+      "title": "Identifying Void-Driven Conductivity Degradation via Differentiable Electro-Thermo-Mechanical Model Updating",
+      "authors": [
+        "Rui Barreira",
+        "Nils Koltzenburg",
+        "Selcuk Mentese",
+        "Robin Wieland",
+        "Uwe Kramer",
+        "Aathuran Rajeswaran",
+        "Bekim Berisha"
+      ],
+      "link": "https://arxiv.org/abs/2612.11018"
+    },
+    {
+      "arxiv_id": "2612.08037v1",
+      "title": "Numerical Approximation of Quasilinear Hyperbolic Problems: A Comparison of PINNs and HHT-$\\alpha$ Finite Element Methods",
+      "authors": [
+        "Ram Manohar",
+        "S. M. Mallikarjunaiah"
+      ],
+      "link": "https://arxiv.org/abs/2612.08037"
+    },
+    {
+      "arxiv_id": "2612.08682v1",
+      "title": "Quantitative Error Analysis of Randomized Neural Networks for Elliptic Surface PDEs",
+      "authors": [
+        "Jingbo Sun",
+        "Fei Wang"
+      ],
+      "link": "https://arxiv.org/abs/2612.08682"
+    },
+    {
+      "arxiv_id": "2612.08714v1",
+      "title": "Structure-preserving approximations of a combustion model with finite-time blow-up",
+      "authors": [
+        "Mario Pezzella",
+        "Yusuf Olatunji Tijani"
+      ],
+      "link": "https://arxiv.org/abs/2612.08714"
+    },
+    {
+      "arxiv_id": "2612.10131v1",
+      "title": "Discontinuous Galerkin Method for MRxMHD in Cartesian Slabs",
+      "authors": [
+        "Rongping Tang",
+        "Kenneth Duru",
+        "Dean Muir",
+        "Matthew Hole",
+        "Arash Tavassoli"
+      ],
+      "link": "https://arxiv.org/abs/2612.10131"
+    },
+    {
+      "arxiv_id": "2612.10385v1",
+      "title": "Bound-Preserving and Pseudo-Energy-Law-Preserving Schemes for the Gierer--Meinhardt System: Analysis and Multiscale Dynamics",
+      "authors": [
+        "Min Wang",
+        "Xiaoli Li"
+      ],
+      "link": "https://arxiv.org/abs/2612.10385"
+    }
+  ]
+}

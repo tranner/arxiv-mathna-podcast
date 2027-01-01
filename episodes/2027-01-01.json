@@ -1,0 +1,157 @@
+{
+  "date": "2027-01-01",
+  "title": "arXiv Numerical Analysis Daily (Beta) \u2014 2027-01-01",
+  "duration_seconds": 846.561,
+  "deep_dive": [
+    {
+      "arxiv_id": "2612.50503v1",
+      "title": "A locally fitted linearized implicit scheme driven by nonlinear steps: application to chemotaxis models",
+      "authors": [
+        "M. Benzakour Amine"
+      ],
+      "link": "https://arxiv.org/abs/2612.50503"
+    },
+    {
+      "arxiv_id": "2612.51109v1",
+      "title": "A Parallel Implementation of the INTERNODES Method for Non-Conforming Interface Coupling: Accuracy and Scalability Analysis",
+      "authors": [
+        "Filippo Zacchei",
+        "Agnese dall'Olio",
+        "Michele Bucelli",
+        "Pasquale Claudio Africa",
+        "Paola Gervasio"
+      ],
+      "link": "https://arxiv.org/abs/2612.51109"
+    },
+    {
+      "arxiv_id": "2612.49168v1",
+      "title": "Continuum limit of Timoshenko beam networks",
+      "authors": [
+        "Moritz Hauck",
+        "Axel M{\\aa}lqvist",
+        "Lucia Swoboda",
+        "Johan W{\\\"a}rneg{\\aa}rd"
+      ],
+      "link": "https://arxiv.org/abs/2612.49168"
+    }
+  ],
+  "roundup": [
+    {
+      "arxiv_id": "2612.49859v1",
+      "title": "Optimal Auxiliary Space Preconditioners for Morley Discretizations on Graded Tetrahedral Meshes",
+      "authors": [
+        "Zijun Jia",
+        "Jingzhi Li",
+        "Shuo Zhang"
+      ],
+      "link": "https://arxiv.org/abs/2612.49859"
+    },
+    {
+      "arxiv_id": "2612.49541v1",
+      "title": "A topological derivative approach to a $3$D inverse acoustic obstacle scattering problem in the time domain",
+      "authors": [
+        "Shutong Hou",
+        "Yunxin Gao",
+        "Haibing Wang"
+      ],
+      "link": "https://arxiv.org/abs/2612.49541"
+    },
+    {
+      "arxiv_id": "2612.51010v1",
+      "title": "GeoSWE: memory-efficient multi-GPU flood simulation from county to continent with the full shallow-water equations",
+      "authors": [
+        "Peng Chen"
+      ],
+      "link": "https://arxiv.org/abs/2612.51010"
+    },
+    {
+      "arxiv_id": "2612.50886v1",
+      "title": "Mean field error estimates for the random batch method with singular Biot--Savart interactions",
+      "authors": [
+        "Zhenyu Huang",
+        "Shi Jin",
+        "Lei Li"
+      ],
+      "link": "https://arxiv.org/abs/2612.50886"
+    },
+    {
+      "arxiv_id": "2612.49750v1",
+      "title": "A posteriori error estimates for the fictitious domain approximations of the stokes problem",
+      "authors": [
+        "B. Kozlov",
+        "S. Repin"
+      ],
+      "link": "https://arxiv.org/abs/2612.49750"
+    },
+    {
+      "arxiv_id": "2612.49839v1",
+      "title": "Inverse monotonicity of the Crouzeix--Raviart method beyond local $Z$-matrix conditions",
+      "authors": [
+        "Hiroki Ishizaka"
+      ],
+      "link": "https://arxiv.org/abs/2612.49839"
+    },
+    {
+      "arxiv_id": "2612.49379v1",
+      "title": "Neural Measure Spaces for Bayesian Inverse Problems in Infinite Dimensions",
+      "authors": [
+        "Georgios Arampatzis",
+        "Masoumeh Dashti",
+        "Stylianos Katsarakis",
+        "Charalambos Makridakis"
+      ],
+      "link": "https://arxiv.org/abs/2612.49379"
+    },
+    {
+      "arxiv_id": "2612.49360v1",
+      "title": "A Flux-Constrained Generalized Finite Difference Method for Fractured Reservoir Simulation",
+      "authors": [
+        "Aaron Tellez",
+        "Aymen Laadhari",
+        "Hadi Hajibeygi",
+        "Mohammed Al-Kobaisi"
+      ],
+      "link": "https://arxiv.org/abs/2612.49360"
+    },
+    {
+      "arxiv_id": "2612.49374v1",
+      "title": "Dynamic Multicontinuum Homogenization for Two-Phase Reactive Flow in Porous Media",
+      "authors": [
+        "Mohammed Al-Kobaisi",
+        "Dmitry Ammosova",
+        "Yalchin Efendiev"
+      ],
+      "link": "https://arxiv.org/abs/2612.49374"
+    },
+    {
+      "arxiv_id": "2612.49381v1",
+      "title": "A Comparison of Sampling Methods for Inverse Biharmonic Scattering by Free Plate Cavities from Far-Field Data",
+      "authors": [
+        "Carlos Borges",
+        "Rafael Ceja-ayala",
+        "Peter Nekrasov",
+        "Angela Wang"
+      ],
+      "link": "https://arxiv.org/abs/2612.49381"
+    },
+    {
+      "arxiv_id": "2612.49498v1",
+      "title": "Two-level integral-equation preconditioning for scattering by trapping obstacles",
+      "authors": [
+        "Oscar P. Bruno",
+        "Sebastian A. Lamas",
+        "Manuel A. Santana"
+      ],
+      "link": "https://arxiv.org/abs/2612.49498"
+    },
+    {
+      "arxiv_id": "2612.49530v1",
+      "title": "Stability and convergence of the method of fundamental solutions for three-dimensional Helmholtz problems",
+      "authors": [
+        "Shutong Hou",
+        "Yunxin Gao"
+      ],
+      "link": "https://arxiv.org/abs/2612.49530"
+    }
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "date": "2026-12-07",
+  "title": "arXiv Numerical Analysis Daily (Beta) \u2014 2026-12-07",
+  "duration_seconds": 904.684,
+  "deep_dive": [
+    {
+      "arxiv_id": "2612.06710v1",
+      "title": "Convergence of Discrete Authalic Flow to Area-Preserving Diffeomorphisms",
+      "authors": [
+        "Shu-Yung Liu"
+      ],
+      "link": "https://arxiv.org/abs/2612.06710"
+    },
+    {
+      "arxiv_id": "2612.07355v1",
+      "title": "Numerical study of discontinuous Galerkin approximations to dynamic poroelasticity in first-order form",
+      "authors": [
+        "Pavel Shamko",
+        "Markus Bause"
+      ],
+      "link": "https://arxiv.org/abs/2612.07355"
+    },
+    {
+      "arxiv_id": "2612.06547v1",
+      "title": "Parallel-in-Time Relaxation for Chaotic Systems with Timescale-Independent Convergence",
+      "authors": [
+        "David A. Vargas",
+        "Patrick Blonigan",
+        "Eric C. Cyr",
+        "Robert D. Falgout",
+        "Stefanie G\\\"{u}nther",
+        "Jacob B. Schroder"
+      ],
+      "link": "https://arxiv.org/abs/2612.06547"
+    }
+  ],
+  "roundup": [
+    {
+      "arxiv_id": "2612.06873v1",
+      "title": "Numerical analysis of a Fourier-spectral thresholding scheme for the half-harmonic map heat flow",
+      "authors": [
+        "Kilian Koch",
+        "Christof Melcher",
+        "Nam Anh Nguyen",
+        "Arnold Reusken"
+      ],
+      "link": "https://arxiv.org/abs/2612.06873"
+    },
+    {
+      "arxiv_id": "2612.07550v1",
+      "title": "Residual-based adaptivity for the Landau-Lifshitz-Gilbert equation",
+      "authors": [
+        "Willy D\\\"orfler",
+        "Stefan Karch"
+      ],
+      "link": "https://arxiv.org/abs/2612.07550"
+    },
+    {
+      "arxiv_id": "2612.06630v1",
+      "title": "A barycentric-refinement-based Isomanifold Stuffing strategy for domains with smooth boundaries",
+      "authors": [
+        "John I. Parks",
+        "Rapha\\\"el Tinarrage",
+        "David M. Williams",
+        "Mathijs Wintraecken"
+      ],
+      "link": "https://arxiv.org/abs/2612.06630"
+    },
+    {
+      "arxiv_id": "2612.06876v1",
+      "title": "A two-level Gauss--Newton method for the distributed neural approximation of partial differential equations",
+      "authors": [
+        "Santiago Badia",
+        "Alberto F. Mart\\'in"
+      ],
+      "link": "https://arxiv.org/abs/2612.06876"
+    },
+    {
+      "arxiv_id": "2612.07710v1",
+      "title": "Reverse-Mode Differentiation through Port-Preserving Elimination Trees for Multi-Experiment Inverse Problems",
+      "authors": [
+        "Dalong Wu"
+      ],
+      "link": "https://arxiv.org/abs/2612.07710"
+    },
+    {
+      "arxiv_id": "2612.07417v1",
+      "title": "Numerical study of discontinuous Galerkin approximations to the first-order evolutionary form of the wave equation",
+      "authors": [
+        "Pavel Shamko",
+        "Mathias Anselmann",
+        "Markus Bause"
+      ],
+      "link": "https://arxiv.org/abs/2612.07417"
+    },
+    {
+      "arxiv_id": "2612.06595v1",
+      "title": "Analysis of a N\\'{e}d\\'{e}lec Finite Element Method for Maxwell's Equations with Second-Harmonic Generation",
+      "authors": [
+        "Ansh Desai",
+        "Peter Monk"
+      ],
+      "link": "https://arxiv.org/abs/2612.06595"
+    },
+    {
+      "arxiv_id": "2612.06872v1",
+      "title": "Verifying the bijectivity of linearized elliptic operators using Schur complement coercivity and the hypercircle method",
+      "authors": [
+        "Kouta Sekine"
+      ],
+      "link": "https://arxiv.org/abs/2612.06872"
+    },
+    {
+      "arxiv_id": "2612.07839v1",
+      "title": "Stochastic-LegONet: Structure-preserving dynamical low-rank uncertainty propagation with reusable neural operator blocks",
+      "authors": [
+        "Cindy Xiangrui Kong",
+        "Yueqi Wang",
+        "Guang Lin"
+      ],
+      "link": "https://arxiv.org/abs/2612.07839"
+    },
+    {
+      "arxiv_id": "2612.06616v1",
+      "title": "Homogenization of disordered mechanical lattices",
+      "authors": [
+        "Jacinto Ulloa",
+        "Patricio Rodr\\'iguez",
+        "Esteban Samaniego",
+        "Mar\\'ia del Pilar Ariza",
+        "Michael Ortiz"
+      ],
+      "link": "https://arxiv.org/abs/2612.06616"
+    },
+    {
+      "arxiv_id": "2612.07067v1",
+      "title": "Nonuniform L2-1$_{\\sigma}$ scheme and its error estimate for the variable-exponent subdiffusion equation",
+      "authors": [
+        "Wenlin Qiu",
+        "Kexin Li",
+        "Yiqun Li",
+        "Hao Zhang"
+      ],
+      "link": "https://arxiv.org/abs/2612.07067"
+    },
+    {
+      "arxiv_id": "2612.07584v1",
+      "title": "Solving ODEs for Nonlinear Dynamics with Symplectic and Geometric Integration",
+      "authors": [
+        "Christian Offen"
+      ],
+      "link": "https://arxiv.org/abs/2612.07584"
+    }
+  ]
+}

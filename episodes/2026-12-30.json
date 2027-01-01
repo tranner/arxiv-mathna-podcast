@@ -1,0 +1,158 @@
+{
+  "date": "2026-12-30",
+  "title": "arXiv Numerical Analysis Daily (Beta) \u2014 2026-12-30",
+  "duration_seconds": 764.555,
+  "deep_dive": [
+    {
+      "arxiv_id": "2612.46272v1",
+      "title": "Characteristic Prediction and Regularity-Guided Eulerian Correction for Viscous Conservation Laws on Surfaces",
+      "authors": [
+        "Xiaobin Li",
+        "Leevan Ling",
+        "Yizhong Sun"
+      ],
+      "link": "https://arxiv.org/abs/2612.46272"
+    },
+    {
+      "arxiv_id": "2612.46651v1",
+      "title": "Optimization on Affine-Transversal Hilbert Submanifolds: Part II -- Applications to Inextensible Elastic Rods",
+      "authors": [
+        "Yongcun Song",
+        "Luhao Xue",
+        "Xiaoming Yuan",
+        "Hangrui Yue"
+      ],
+      "link": "https://arxiv.org/abs/2612.46651"
+    },
+    {
+      "arxiv_id": "2612.45618v1",
+      "title": "Instability under time refinement in weak Galerkin methods for diffusion with explicit Robin fluxes on curved domains",
+      "authors": [
+        "Qingguang Guan"
+      ],
+      "link": "https://arxiv.org/abs/2612.45618"
+    }
+  ],
+  "roundup": [
+    {
+      "arxiv_id": "2612.46524v1",
+      "title": "An efficient energy-stable finite element scheme for the thermodynamically consistent non-isothermal Cahn--Hilliard--Navier--Stokes system with variable density",
+      "authors": [
+        "Meiting Wang",
+        "Guang-an Zou",
+        "Hongfei Fu"
+      ],
+      "link": "https://arxiv.org/abs/2612.46524"
+    },
+    {
+      "arxiv_id": "2612.47165v1",
+      "title": "Long-time weak convergence and invariant measure approximation for the stochastic Cahn--Hilliard equation in dimensions $d\\le 3$",
+      "authors": [
+        "Shuhan Zhang",
+        "Nan Deng",
+        "Wanrong Cao"
+      ],
+      "link": "https://arxiv.org/abs/2612.47165"
+    },
+    {
+      "arxiv_id": "2612.46916v1",
+      "title": "Joint Identification of Microbubble Density and Tissue Nonlinearity in a Time-Periodic Westervelt--Bubble Model",
+      "authors": [
+        "Duc Toan Truong",
+        "Thanh Ngo Vo Ke",
+        "Chi M. Phan",
+        "Tran Nhat Luan"
+      ],
+      "link": "https://arxiv.org/abs/2612.46916"
+    },
+    {
+      "arxiv_id": "2612.47179v1",
+      "title": "Stability at the free-space limit of FDTD schemes for the wave equation on arbitrary staircased domains",
+      "authors": [
+        "Jan Wouter Smits"
+      ],
+      "link": "https://arxiv.org/abs/2612.47179"
+    },
+    {
+      "arxiv_id": "2612.46498v1",
+      "title": "Does Euler discretization preserve most probable transition paths?",
+      "authors": [
+        "Shanqi Liu",
+        "Qiqi Lian",
+        "Jinqiao Duan",
+        "Hongjun Gao"
+      ],
+      "link": "https://arxiv.org/abs/2612.46498"
+    },
+    {
+      "arxiv_id": "2612.45873v1",
+      "title": "Gaussian process surrogates with predictive uncertainty for MHD flows in liquid metal fusion blankets: assessment in rectangular ducts with expansion",
+      "authors": [
+        "Hoang Tran",
+        "Yuchen Jiang",
+        "Miroslav Stoyanov",
+        "Cory Hauck",
+        "Sergey Smolentsev"
+      ],
+      "link": "https://arxiv.org/abs/2612.45873"
+    },
+    {
+      "arxiv_id": "2612.45712v1",
+      "title": "Minimum-Residual Approximation of Elliptic Partial Differential Equations with Small Parametric Uncertainty",
+      "authors": [
+        "Jorge Perera",
+        "Gujji Murali Mohan Reddy",
+        "Sergio Rojas"
+      ],
+      "link": "https://arxiv.org/abs/2612.45712"
+    },
+    {
+      "arxiv_id": "2612.46403v1",
+      "title": "Train the trunk, solve for the branch: a two-grid theory of deep-learning hybrid solvers for diffusion and wave problems",
+      "authors": [
+        "Jan Willem van Beek",
+        "Victorita Dolean",
+        "Florian Richard"
+      ],
+      "link": "https://arxiv.org/abs/2612.46403"
+    },
+    {
+      "arxiv_id": "2612.45689v1",
+      "title": "A structure-preserving projected gradient method with explicit energy control for phase-field topology optimization",
+      "authors": [
+        "Guanghua Ji"
+      ],
+      "link": "https://arxiv.org/abs/2612.45689"
+    },
+    {
+      "arxiv_id": "2612.45844v1",
+      "title": "Helmholtz transmission problem with generalized impedance boundary condition: Mathematical and numerical analyses",
+      "authors": [
+        "Zhe Zhu",
+        "Lei Lin",
+        "Wei Yang",
+        "Hongtao Yang"
+      ],
+      "link": "https://arxiv.org/abs/2612.45844"
+    },
+    {
+      "arxiv_id": "2612.45928v1",
+      "title": "A Variational Principle for Data-Driven Modeling of Gradient Flows: Learning Free Energies from Unpaired Particle Snapshots",
+      "authors": [
+        "Xiaofan Li",
+        "Qi Tang",
+        "Yiwei Wang"
+      ],
+      "link": "https://arxiv.org/abs/2612.45928"
+    },
+    {
+      "arxiv_id": "2612.46185v1",
+      "title": "Edge singularities and highly accurate BIE solver for open-arc scattering problems with biharmonic wave equation",
+      "authors": [
+        "Yixuan X Kong",
+        "Tao Yin"
+      ],
+      "link": "https://arxiv.org/abs/2612.46185"
+    }
+  ]
+}

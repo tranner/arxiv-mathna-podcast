@@ -1,0 +1,157 @@
+{
+  "date": "2026-12-23",
+  "title": "arXiv Numerical Analysis Daily (Beta) \u2014 2026-12-23",
+  "duration_seconds": 740.661,
+  "deep_dive": [
+    {
+      "arxiv_id": "2612.36980v1",
+      "title": "A CCBM-based topological sensitivity method for the detection and reconstruction of small Dirichlet obstacles in a scalar wave equation",
+      "authors": [
+        "Lekbir Afraites",
+        "Aissam Hadri",
+        "Mourad Hrizi",
+        "Hamza Kahlaoui",
+        "Julius Fergy Tiongson Rabago"
+      ],
+      "link": "https://arxiv.org/abs/2612.36980"
+    },
+    {
+      "arxiv_id": "2612.36582v1",
+      "title": "Div-curl-grad compatible CG-DG spaces on mixed unstructured straight and curved isoparametric elements in two and three space dimensions",
+      "authors": [
+        "R\\'emi Abgrall",
+        "Michael Dumbser",
+        "Mario Ricchiuto"
+      ],
+      "link": "https://arxiv.org/abs/2612.36582"
+    },
+    {
+      "arxiv_id": "2612.35690v1",
+      "title": "Discrete Convergence Analysis and Local Time-Stepping For Wave Equations with Time-Dependent Coefficients",
+      "authors": [
+        "Oussama Al Jarroudi",
+        "Marcus J. Grote"
+      ],
+      "link": "https://arxiv.org/abs/2612.35690"
+    }
+  ],
+  "roundup": [
+    {
+      "arxiv_id": "2612.36709v1",
+      "title": "Function-Space Newton Methods for Neural-Network-Parametrized PDE-Constrained Optimization",
+      "authors": [
+        "Michael Hinterm\\\"uller",
+        "Denis Korolev",
+        "Marius Zeinhofer"
+      ],
+      "link": "https://arxiv.org/abs/2612.36709"
+    },
+    {
+      "arxiv_id": "2612.37212v1",
+      "title": "Solving gradient flow equations by adaptive space-time finite elements and bilevel variable-metric optimization",
+      "authors": [
+        "Peter Gangl",
+        "Christian K\\\"othe"
+      ],
+      "link": "https://arxiv.org/abs/2612.37212"
+    },
+    {
+      "arxiv_id": "2612.37524v1",
+      "title": "A Virtually Unknown Finite Element Closely Related to Tessler-Hughes's 9 DOF Reissner-Mindlin Triangle",
+      "authors": [
+        "Xuefeng Liu"
+      ],
+      "link": "https://arxiv.org/abs/2612.37524"
+    },
+    {
+      "arxiv_id": "2612.35860v1",
+      "title": "Curvature- and stabilization-informed neural mesh adaptation for finite element formulations",
+      "authors": [
+        "S\\\"uleyman Cengizci",
+        "B. Emek Abali"
+      ],
+      "link": "https://arxiv.org/abs/2612.35860"
+    },
+    {
+      "arxiv_id": "2612.36040v1",
+      "title": "A nonlinear differential inequality and its applications to the error analysis of LDG methods",
+      "authors": [
+        "Yutaro Himeki",
+        "Norikazu Saito"
+      ],
+      "link": "https://arxiv.org/abs/2612.36040"
+    },
+    {
+      "arxiv_id": "2612.36658v1",
+      "title": "A two-field mixed finite element method for the Reissner--Mindlin plate with a priori and a posteriori error analysis",
+      "authors": [
+        "Rui Ma",
+        "Qi Sun"
+      ],
+      "link": "https://arxiv.org/abs/2612.36658"
+    },
+    {
+      "arxiv_id": "2612.36526v1",
+      "title": "Elastodynamic Homogenization of Particulate Composites: Computation, Theory and Spectral Analysis",
+      "authors": [
+        "Ning Ding",
+        "Gal Shmuel",
+        "Huiming Yin",
+        "Chunlin Wu"
+      ],
+      "link": "https://arxiv.org/abs/2612.36526"
+    },
+    {
+      "arxiv_id": "2612.37292v1",
+      "title": "Error analysis of PINNs for HJB equations via forward-backward splitting",
+      "authors": [
+        "Samuele Cipriani",
+        "Philipp Schmocker"
+      ],
+      "link": "https://arxiv.org/abs/2612.37292"
+    },
+    {
+      "arxiv_id": "2612.35742v1",
+      "title": "Sparse-grid sensitivity analysis and reduced modeling of the GEMX/CST gyrokinetic model for power handling",
+      "authors": [
+        "Calder Haubrich",
+        "Ionu\\c{t}-Gabriel Farca\\c{s}",
+        "Zhichen Feng",
+        "James Myra",
+        "Yang Chen",
+        "Scott Parker"
+      ],
+      "link": "https://arxiv.org/abs/2612.35742"
+    },
+    {
+      "arxiv_id": "2612.36914v1",
+      "title": "Stability of residual-based error estimators for quasilinear PDEs beyond lowest-order FEM",
+      "authors": [
+        "Philipp Bringmann",
+        "Christoph Lietz",
+        "Dirk Praetorius"
+      ],
+      "link": "https://arxiv.org/abs/2612.36914"
+    },
+    {
+      "arxiv_id": "2612.36919v1",
+      "title": "Rate-optimal higher-order adaptive FEM for strongly monotone nonlinear PDEs",
+      "authors": [
+        "Dario Ferloni",
+        "Gregor Gantner"
+      ],
+      "link": "https://arxiv.org/abs/2612.36919"
+    },
+    {
+      "arxiv_id": "2612.36491v1",
+      "title": "A Tensor-Train Tensor Neural Network (TT-TNN) Galerkin Method for High-Dimensional Elliptic PDEs",
+      "authors": [
+        "Tong Wang",
+        "Li-Lian Wang",
+        "Sheng Chen",
+        "Tao Tang"
+      ],
+      "link": "https://arxiv.org/abs/2612.36491"
+    }
+  ]
+}

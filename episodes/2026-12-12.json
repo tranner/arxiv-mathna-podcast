@@ -1,0 +1,158 @@
+{
+  "date": "2026-12-12",
+  "title": "arXiv Numerical Analysis Daily (Beta) \u2014 2026-12-12",
+  "duration_seconds": 867.754,
+  "deep_dive": [
+    {
+      "arxiv_id": "2612.16745v1",
+      "title": "Optimal Error Estimates for a Robin--Robin Partitioned Method with an Auxiliary Interface Variable in Fluid--Structure Interaction",
+      "authors": [
+        "Wenlong He",
+        "Thomas Wick",
+        "Xiaohe Yue",
+        "Haibiao Zheng"
+      ],
+      "link": "https://arxiv.org/abs/2612.16745"
+    },
+    {
+      "arxiv_id": "2612.16997v1",
+      "title": "A Fully Adaptive Method for the Optimal Control of Semilinear Elliptic PDEs Under Uncertainty Using Low-Rank Tensors",
+      "authors": [
+        "Sebastian Garreis",
+        "Michael Ulbrich"
+      ],
+      "link": "https://arxiv.org/abs/2612.16997"
+    },
+    {
+      "arxiv_id": "2612.16411v1",
+      "title": "Waveform relaxation for parabolic integro-differential equations of Volterra type",
+      "authors": [
+        "Hermann Brunner",
+        "Ronald D. Haynes",
+        "Hui Liang"
+      ],
+      "link": "https://arxiv.org/abs/2612.16411"
+    }
+  ],
+  "roundup": [
+    {
+      "arxiv_id": "2612.15562v1",
+      "title": "Efficient computation of uncertainty for statistical finite elements using domain decomposition",
+      "authors": [
+        "Brandon John O'Connell",
+        "Keith Worden",
+        "Timothy James Rogers"
+      ],
+      "link": "https://arxiv.org/abs/2612.15562"
+    },
+    {
+      "arxiv_id": "2612.16830v1",
+      "title": "A well balanced MUSCL-Hancock scheme for shallow water equations",
+      "authors": [
+        "Suryaraj B.",
+        "K. Sudarshan Kumar"
+      ],
+      "link": "https://arxiv.org/abs/2612.16830"
+    },
+    {
+      "arxiv_id": "2612.16680v1",
+      "title": "Vulpes: a Flexible and Parallel Library for High-Order Discontinuous Polytopal Element Simulations",
+      "authors": [
+        "Paola F. Antonietti",
+        "Matteo Caldana",
+        "Francesco Daniele",
+        "Nicola De March",
+        "Ivan Fumagalli",
+        "Ilario Mazzieri",
+        "Stefano Pagani",
+        "Pedro S. Peixoto",
+        "Francesco Rosnati"
+      ],
+      "link": "https://arxiv.org/abs/2612.16680"
+    },
+    {
+      "arxiv_id": "2612.17006v1",
+      "title": "Compatible Weight-Adjusted Mass Preconditioning",
+      "authors": [
+        "Julian Owezarek",
+        "William Barham"
+      ],
+      "link": "https://arxiv.org/abs/2612.17006"
+    },
+    {
+      "arxiv_id": "2612.16768v1",
+      "title": "Numerical approach for the shape and mass optimization with the Monge--Kantorovich problem and a convex Beckmann scheme",
+      "authors": [
+        "Babacar Mbaye Ndiaye",
+        "Diaraf Seck"
+      ],
+      "link": "https://arxiv.org/abs/2612.16768"
+    },
+    {
+      "arxiv_id": "2612.16271v1",
+      "title": "Mathematical analysis of variance-based reliability sensitivity indices for affine linear limit-state functions",
+      "authors": [
+        "Elisabeth Ullmann"
+      ],
+      "link": "https://arxiv.org/abs/2612.16271"
+    },
+    {
+      "arxiv_id": "2612.16471v1",
+      "title": "A fast algorithm for inverse scattering",
+      "authors": [
+        "Shari Moskow",
+        "John C. Schotland",
+        "Jenn-Nan Wang"
+      ],
+      "link": "https://arxiv.org/abs/2612.16471"
+    },
+    {
+      "arxiv_id": "2612.17073v1",
+      "title": "Graph Multirate Runge Kutta for Scalar Conservation Laws",
+      "authors": [
+        "Brea Swartwood",
+        "Omar Duran",
+        "Hamdi Tchelepi"
+      ],
+      "link": "https://arxiv.org/abs/2612.17073"
+    },
+    {
+      "arxiv_id": "2612.16754v1",
+      "title": "Optimal time-stepping for Caputo differential equations",
+      "authors": [
+        "Markus Faustmann",
+        "Michael Feischl",
+        "David Niederkofler"
+      ],
+      "link": "https://arxiv.org/abs/2612.16754"
+    },
+    {
+      "arxiv_id": "2612.15877v1",
+      "title": "Uniformly well-separated nested spherical designs",
+      "authors": [
+        "Yuchen Xiao",
+        "Xiaosheng Zhuang"
+      ],
+      "link": "https://arxiv.org/abs/2612.15877"
+    },
+    {
+      "arxiv_id": "2612.15589v1",
+      "title": "Ritz-Value Perturbations under Gaussian Sketching",
+      "authors": [
+        "Yi Zhou",
+        "Fran\\c{c}oise Tisseur"
+      ],
+      "link": "https://arxiv.org/abs/2612.15589"
+    },
+    {
+      "arxiv_id": "2612.15880v1",
+      "title": "Block Column Subset Selection: Understanding Greedy Volume Pivoting",
+      "authors": [
+        "Jamie Haddock",
+        "Riley Murray",
+        "Mitchell Scott"
+      ],
+      "link": "https://arxiv.org/abs/2612.15880"
+    }
+  ]
+}
